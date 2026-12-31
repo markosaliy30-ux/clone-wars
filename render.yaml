@@ -1,0 +1,10 @@
+# Lets Render (render.com) put the game online straight from this repository.
+services:
+  - type: web
+    name: clone-wars
+    runtime: node
+    plan: free
+    rootDir: game
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /

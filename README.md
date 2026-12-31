@@ -11,6 +11,9 @@ A souls-like boss game for the browser. Up to 8 friends join with a room code an
     npm start
 Then open http://localhost:8080. The secret code on the character screen is in `game/src/progress.js`.
 
+## Put it online
+[Deploy to Render](https://render.com/deploy?repo=https://github.com/markosaliy30-ux/clone-wars), sign in, and confirm. Share the address it gives you; friends join with the room code.
+
 ## Where it stands
 - 13 of 15 characters are playable. Anna Maia and Arfah still need powers. There is no boss yet, only a practice giant and small enemies.
 - Rooms with a code work through `game/server.mjs`. To play over the internet it needs a host that runs Node and allows WebSockets.
