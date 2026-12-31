@@ -1,0 +1,4 @@
+Karate suit, belt, knot, headband, tails, hair: original, generated for this character, no third-party asset
+Shoes and socks: punkduck_tennis_shoes, punkduck, CC BY 3.0 (makehumancommunity.org), marks painted out, recoloured plain white
+Body shape used for the cloth drape, hands, hand skin (young_caucasian_male crop), rig: MakeHuman / MPFB, CC0
+Head base mesh and identity shapes: ICT FaceKit, USC ICT, MIT (no photo used; face is an original design, skin fully painted by script)

@@ -1,0 +1,49 @@
+{
+ "note": "local rotation quaternions [x,y,z,w], glTF/three.js convention; already the node defaults in every GLB",
+ "order": [
+  "upperarm2_l",
+  "lowerarm2_l",
+  "hand2_l",
+  "upperarm2_r",
+  "lowerarm2_r",
+  "hand2_r"
+ ],
+ "rotation": {
+  "upperarm2_l": [
+   0.046146,
+   -0.088255,
+   -0.9811,
+   0.165905
+  ],
+  "lowerarm2_l": [
+   0.301545,
+   0.046535,
+   -0.016381,
+   0.952175
+  ],
+  "hand2_l": [
+   -0.009142,
+   0.362928,
+   -0.083216,
+   0.928049
+  ],
+  "upperarm2_r": [
+   0.045622,
+   0.087906,
+   0.982105,
+   0.160192
+  ],
+  "lowerarm2_r": [
+   0.299466,
+   -0.046619,
+   0.016663,
+   0.952822
+  ],
+  "hand2_r": [
+   -0.00903,
+   -0.362886,
+   0.082857,
+   0.928099
+  ]
+ }
+}

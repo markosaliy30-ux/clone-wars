@@ -1,0 +1,52 @@
+// Pictures for the ultimates of Gojemi, Melissa, Sienna and Ceecee. Plates cover the whole screen of the caster only: London from far away,
+// Melissa's eye, colour that drains from the edges. card() is the coloured light behind a portrait.
+import * as T from 'three';
+const tri=new T.BufferGeometry;tri.setAttribute('position',new T.Float32BufferAttribute([-1,-1,0,3,-1,0,-1,3,0],3));
+const N='float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}float fb(vec2 p){return n(p)*.5+n(p*2.1+3.)*.27+n(p*4.3+7.)*.15+n(p*9.1)*.08;}';
+const HEAD=N+'varying vec2 q;uniform float s,l,r,op,soft;uniform vec3 col;uniform sampler2D m;',END='\n#include <colorspace_fragment>\n';
+const SRC={
+ // s = seconds since the plate began. The light arrives first, without a sound.
+ london:`float box(float x,float a,float w,float t){return abs(x-a)<w?t:-1.;}
+float city(float x){float c=floor(x*9.),d=floor(x*23.+5.);float y=.03+.10*h(vec2(c,1.))*step(.25,h(vec2(c,4.)))+.05*h(vec2(d,2.));y+=.07*step(.86,h(vec2(floor(x*14.),8.)));
+ float a=x+.62;y=max(y,box(x,-.62,.030,.40));y=max(y,abs(a)<.036&&abs(a)>.0?.355:0.);y=max(y,abs(a)<.030?.40+.115*(1.-abs(a)/.030):0.);y=max(y,box(x,-.40,.20,.115+.022*step(.6,fract(x*26.))));y=max(y,box(x,-.20,.026,.23));
+ float b=x-.98;y=max(y,abs(b)<.085?.56*(1.-abs(b)/.085):0.);b=x-.60;y=max(y,abs(b)<.085?.17+sqrt(max(0.,.0072-b*b))*1.15:0.);y=max(y,box(x,.60,.012,.315));y=max(y,box(x,.60,.12,.13));
+ b=x-1.38;y=max(y,abs(b)<.055?.36*sqrt(max(0.,1.-b*b/.0031)):0.);b=x+1.25;y=max(y,box(x,-1.32,.032,.27));y=max(y,box(x,-1.12,.032,.27));y=max(y,abs(x+1.22)<.1?.18:0.);return y;}
+float sil(vec2 p){float k=smoothstep(.0022,-.0022,p.y-city(p.x));vec2 w=p-vec2(.20,.235);float d=length(w);k=max(k,smoothstep(.007,.003,abs(d-.205)));float a=atan(w.y,w.x)*16./3.14159;k=max(k,smoothstep(.09,.05,abs(fract(a)-.5)*d*1.5)*step(d,.205)*.55);k=max(k,smoothstep(.006,.002,abs(abs(w.x)-(-w.y)*.42))*step(w.y,0.)*step(-.24,w.y));return k;}
+float bx(float y,float k){return .06*(n(vec2(y*5.,k))-.5)+.05*(n(vec2(y*17.,k+3.))-.5)+.018*(n(vec2(y*60.,k+9.))-.5);}
+vec3 sky(vec2 p,float f,float on){vec2 c=p-vec2(-.05,1.02);float a=atan(c.x,c.y*2.3),d=length(c*vec2(1.,2.4));float sw=a+d*1.5-s*.35;vec2 rr=vec2(cos(sw),sin(sw));float w=fb(rr*1.9+vec2(d*2.6-s*.3,d));vec3 o=mix(vec3(.030,.010,.085),vec3(.004,.002,.014),smoothstep(0.,1.3,p.y));o+=vec3(.16,.045,.42)*w*w*w*exp(-d*.8)*2.2;o+=vec3(.75,.42,1.)*exp(-d*d*5.)*(.35+f);o+=vec3(.20,.07,.42)*exp(-p.y*6.)*(.35+f*1.2);
+ float gl=exp(-abs(p.x+.05)*3.)*f;o+=vec3(.42,.16,.95)*gl*(.6+w);
+ float B=0.;for(int i=0;i<3;i++){float k=float(i),off=k*.0;float x=p.x+.05-bx(p.y,k+floor(s*14.)*.0+2.)*(1.+k*2.2)-(k==0.?0.:(k==1.?-.16:.2)*max(0.,.75-p.y));float e=abs(x);float wd=k==0.?.0065:.0022;B+=(smoothstep(wd,wd*.3,e)*2.+wd/(e+.004)*.55)*(k==0.?1.:.5*step(.12,p.y));}
+ float tip=1.4-on*22.;B*=step(tip,p.y);o+=mix(vec3(.55,.28,1.),vec3(1.),clamp(B*.5,0.,1.))*B*min(1.,f*1.4+.0);return o;}
+void main(){vec2 p=vec2(q.x*r*.62,q.y*.62+.21);float z=1.-.05*s;p=(p-vec2(-.05,.2))*z+vec2(-.05,.2);float on=max(0.,s-.16),f=step(.001,on)*(exp(-on*5.)+.75*exp(-max(0.,on-.24)*6.)*step(.24,on));f*=mix(1.,.35,soft);
+ vec3 c;if(p.y>0.){c=sky(p,f,on);float k=sil(p);vec3 edge=vec3(.006,.003,.014)+vec3(.08,.03,.18)*f*exp(-abs(p.x+.05)*4.);float win=step(.93,h(floor(p*vec2(120.,95.))))*step(p.y,city(p.x)-.012);edge+=vec3(.55,.30,.10)*win*.35;c=mix(c,edge,k);c+=vec3(.7,.5,1.)*f*exp(-length((p-vec2(-.05,.03))*vec2(3.,8.)))*1.4;}
+ else{vec2 u=vec2(p.x+(n(vec2(p.x*9.,p.y*120.-s*2.))-.5)*.06*(1.+-p.y*6.),-p.y*1.35);c=sky(u,f,on)*.42;c=mix(c,vec3(.004,.002,.01),sil(u)*.92);c*=.6+.6*n(vec2(p.x*22.,p.y*190.+s*3.));c+=vec3(.01,.005,.022);}
+ c*=smoothstep(0.,.10,s);gl_FragColor=vec4(c,op);`,
+ // Her eye. The iris catches fire, and in the pupil something opens its wings.
+ eye:`void main(){float z=mix(1.,.17,pow(smoothstep(.42,1.,l),2.2));vec2 p=q*vec2(r,1.)*.80*z;float d=length(p),a=atan(p.y,p.x),k=smoothstep(.0,.35,l),fire=smoothstep(.05,.45,l);float pr=mix(.17,.30,k);
+ float w=fb(vec2(a*7.,d*3.-s*.5)),fi=n(vec2(a*42.+w*4.,d*5.-s*1.6*fire));vec3 gr=mix(vec3(.025,.075,.03),vec3(.26,.46,.10),fi*fi+w*.35);vec3 hot=mix(vec3(.55,.05,.0),vec3(1.,.55,.10),fi*w*2.);float in_=smoothstep(.62,.18,d);
+ vec3 iris=mix(gr+vec3(.45,.32,.04)*exp(-pow((d-pr-.05)*13.,2.)),hot,clamp(fire*(in_*1.5+fi*.5-.25),0.,1.));iris*=1.-.85*smoothstep(.50,.66,d);iris*=.55+.75*smoothstep(-.5,.5,-p.y*.6+p.x*.3+.2);
+ vec3 white=vec3(.62,.56,.53)*(1.-.55*smoothstep(.55,1.5,abs(p.x)))-vec3(.0,.10,.10)*smoothstep(.58,.42,abs(n(vec2(p.x*5.+n(p*9.)*2.,p.y*11.))-.5)*8.)*.35;vec3 c=mix(iris,white,smoothstep(.62,.68,d));
+ // the bird in the pupil
+ vec3 pu=vec3(.004,.002,.0);vec2 b=p/pr;float o=smoothstep(.12,.75,l),x=abs(b.x);float bow=mix(-1.25,.55,o);float wing=bow*(x*1.35-x*x*.72)+.02,sp=.80*o+.10;float fe=.055*sin(x*52.)*smoothstep(.12,.6,x);float up=wing+.115*(1.-x/sp),dn=wing-(.24+fe)*(1.-pow(x/sp,3.))*smoothstep(0.,.1,x+.05);float W=smoothstep(.02,-.01,b.y-up)*smoothstep(-.02,.01,b.y-dn)*step(x,sp);
+ float body=smoothstep(.02,-.02,length((b-vec2(0.,-.02))*vec2(6.2,2.6))-.62);vec2 hb=b-vec2(.012,.265);float hd=smoothstep(.012,-.012,length(hb*vec2(1.15,1.))-.062);hd=max(hd,smoothstep(.012,-.012,abs(hb.y-.004+hb.x*.35)+hb.x*.42-.050)*step(.03,hb.x)*step(hb.x,.125));hd=max(hd,smoothstep(.010,-.010,abs(hb.y-.055+hb.x*1.1)-.016-.05*(hb.x+.14))*step(-.14,hb.x)*step(hb.x,.0));float ty=max(0.,-b.y-.18),tl=0.;for(int i=-1;i<2;i++){float c0=float(i)*(ty*.55+ty*ty*.5)+.05*sin(b.y*9.+s*3.+float(i))*ty*2.;tl=max(tl,smoothstep(.016,-.016,abs(b.x-c0)-.040*(1.-ty*.9)-.02*exp(-pow((ty-.50)*9.,2.))));}tl*=step(b.y,-.12)*step(ty,.66);float B=clamp(W+body+hd+tl,0.,1.);
+ float fl=fb(vec2(b.x*3.,b.y*3.5-s*4.));pu+=vec3(1.,.28,.03)*pow(max(0.,1.-length(b)*.86),1.3)*(.25+fl*1.2)*o;pu=mix(pu,mix(vec3(1.,.30,.03),vec3(1.,.82,.42),clamp(fl*1.6-.2,0.,1.)),B*smoothstep(.03,.25,l));c=mix(c,pu,smoothstep(pr+.012,pr-.012,d));
+ // lids, lashes, the light in her eye
+ float up2=.47*sqrt(max(0.,1.-p.x*p.x*.56))+.02,lo=-.45*sqrt(max(0.,1.-p.x*p.x*.60));c*=.35+.65*smoothstep(up2,up2-.30,p.y);float skin=max(smoothstep(-.012,.012,p.y-up2),smoothstep(.012,-.012,p.y-lo));vec3 sk=vec3(.50,.27,.18)*(.55+.35*n(p*26.)+.2*n(p*70.))*(1.-.45*smoothstep(0.,.5,abs(p.y)-.5));sk=mix(sk,vec3(.05,.02,.015),smoothstep(.085,.0,p.y-up2)*step(up2,p.y));sk+=vec3(.5,.16,.02)*fire*exp(-max(0.,abs(p.y)-.5)*6.)*.45;c=mix(c,sk,skin);
+ float lh=p.y-up2,lx=p.x*13.-lh*p.x*9.,li=floor(lx),la=abs(fract(lx)-.5+(h(vec2(li,3.))-.5)*.35),ll=.22+.17*h(vec2(li,7.));float lw=.15*max(0.,1.-lh/ll);c*=1.-.94*smoothstep(lw+.05,lw,la)*step(-.01,lh)*smoothstep(ll,ll*.75,lh);c+=vec3(1.)*smoothstep(.085,.05,length((p-vec2(-.18,.19))*vec2(1.,.8)))*.85*(1.-smoothstep(.5,.75,l));
+ c=mix(c,vec3(1.,.62,.22),smoothstep(.93,1.,l)*(1.-.7*soft));gl_FragColor=vec4(c*smoothstep(0.,.08,l),op);`,
+ // the picture behind it, without its colours, from the edges inwards
+ drain:`void main(){vec2 u=q*.5+.5;vec3 c=texture2D(m,u).rgb;float d=length(q*vec2(1.,.85)),w=n(q*3.+s*.4)*.35;float k=smoothstep(-.12,.30,d+w-mix(1.75,-.3,l));float g=dot(c,vec3(.3,.59,.11));float ln=exp(-pow((d+w-mix(1.75,-.3,l)-.06)*9.,2.))*.35*step(l,.97);vec3 o=mix(c,vec3(g)*vec3(.86,1.,.96),k)+col*ln*(.35+g);gl_FragColor=vec4(o,1.);`};
+const plates=new WeakMap,z=new T.Vector2;
+function make(name){return new T.ShaderMaterial({transparent:true,depthTest:false,depthWrite:false,fog:false,toneMapped:false,uniforms:{s:{value:0},l:{value:0},r:{value:1},op:{value:1},soft:{value:0},col:{value:new T.Color('#fff')},m:{value:null}},vertexShader:'varying vec2 q;void main(){q=position.xy;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:HEAD+SRC[name]+(name==='drain'?'\n':END)+'}'})}
+// Compiles a plate before it is needed (only the caster's computer needs it)
+export function warm(g,...names){const M=plates.get(g)||{};plates.set(g,M);for(const n of names)if(!M[n]){M[n]=make(n);const s=new T.Scene,o=new T.Mesh(tri,M[n]);o.frustumCulled=false;s.add(o);try{g.gfx.R.compile(s,g.gfx.cam)}catch{}}return M}
+// Shows a plate for dur seconds of game time on the caster's own screen. .kill() ends it.
+export function plate(g,p,name,dur,{color='#fff',order=70,fade=0}={}){if(p.id!==g.net.id)return{kill(){}};const M=warm(g,name)[name].clone(),u=M.uniforms;u.col.value.set(color);u.soft.value=g.gfx.soft?1:0;const o=new T.Mesh(tri,M);o.frustumCulled=false;o.renderOrder=order;let copy=null;
+ if(name==='drain'){M.transparent=true;o.onBeforeRender=R=>{R.getDrawingBufferSize(z);if(!copy||copy.image.width!==z.x||copy.image.height!==z.y){copy?.dispose();copy=new T.FramebufferTexture(z.x,z.y);u.m.value=copy}R.copyFramebufferToTexture(copy)}}
+ const e=g.fx.add(o,dur,l=>{u.l.value=l;u.s.value=l*dur;u.r.value=g.gfx.cam.aspect;if(fade)u.op.value=Math.min(1,(1-l)*dur/fade)});e.geo={dispose(){copy?.dispose()}};return e}
+// Fits a clip so that its hit frame falls `at` real seconds after now, whatever the fighter's speed
+export function fit(p,name,hit,at,o={}){if(!p.anim)return;p.anim.play(name,o);const a=p.anim.act||p.anim.over;if(!a)return;const r=p.stat('rate')||1,k=hit/at/r;a.a.timeScale=k;a.left=a.a.getClip().duration/k}
+// Coloured light behind a portrait: rays and a soft disc that always face the camera
+const quad=new T.PlaneGeometry(1,1);
+export function card(g,at,color,{size=5,dur=.4}={}){const M=new T.ShaderMaterial({transparent:true,depthWrite:false,fog:false,toneMapped:false,uniforms:{c:{value:new T.Color(color)},l:{value:0},t:g.fx.time},vertexShader:'varying vec2 q;void main(){q=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:N+`varying vec2 q;uniform vec3 c;uniform float l,t;void main(){float d=length(q),a=atan(q.y,q.x);float ray=smoothstep(.42,.75,n(vec2(a*6.+t*.6,1.))*.7+n(vec2(a*17.-t,4.))*.4);vec3 o=mix(c*.10,c*.95,clamp(exp(-d*d*3.)*1.1+ray*.45*(1.-d),0.,1.));o+=vec3(1.)*exp(-d*d*16.)*.25;float k=smoothstep(1.,.55,d)*smoothstep(0.,.12,l)*smoothstep(1.,.85,l);gl_FragColor=vec4(o,k*.92);${END}}`});
+ const m=new T.Mesh(quad,M);m.renderOrder=9;return g.fx.add(m,dur,l=>{M.uniforms.l.value=l;const v=typeof at==='function'?at():at,d=v.clone().sub(g.gfx.cam.position).normalize();m.position.copy(v).addScaledVector(d,1.1);m.quaternion.copy(g.gfx.cam.quaternion);m.scale.setScalar(size)})}

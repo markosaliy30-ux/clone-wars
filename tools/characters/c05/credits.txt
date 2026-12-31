@@ -1,0 +1,6 @@
+toigo_fisherman_sweater | MRT | CC0 (reshaped, retextured)
+cortu_cargo_pants | Cortu | CC0 (recoloured)
+culturalibre_sneakers | culturalibre, original by yanix | CC BY (recoloured)
+Body, hands, rig, hand skin crop | MakeHuman / MPFB | CC0
+Face base and lashes | USC ICT FaceKit | MIT
+Hair, hoops | made for this project

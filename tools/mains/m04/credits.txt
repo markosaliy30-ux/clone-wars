@@ -1,0 +1,7 @@
+Cyberevan (m04)
+T-shirt: toigo_basic_tucked_t-shirt, MRT, CC0, one half used, hem lengthened, own knit texture
+Trousers and side pocket: cortu_cargo_pants, Cortu Johnstone, CC0, left leg shortened, recoloured
+Trainers: culturalibre_sneakers, culturalibre (original by yanix), CC BY, recoloured white
+Body shape under the long sleeve and machine undersuit, right hand, hand skin, rig: MakeHuman / MPFB, CC0
+Face base mesh: ICT FaceKit, USC ICT, MIT (shape designed from coefficients, no photo)
+Face skin, hair, blindfold, long sleeve, machine plates, lights and all their textures: generated for this project

@@ -1,0 +1,5 @@
+node_modules/
+game/dist/*
+!game/dist/game.js
+__pycache__/
+*.log

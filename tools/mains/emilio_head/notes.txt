@@ -1,0 +1,13 @@
+Emilio's head (m01 neutral-smirk, m02 grin, m03). Original design: ICT FaceKit coefficients + generated paint, no photo.
+head.npz  neutral, smirk: 26719x3 vertices, ICT order and cm units (use as Vs in build.py: x,y,z, face +z; same F/T/mat from ict.npz)
+          coef (100 identity), ao (per vertex), hair (signed cm, >0 = scalp hair), smirk_names/smirk_vals (expression weights)
+Other expression: from shape import head,EMILIO; V=head(8,EMILIO,dict(mouthSmile_L=.8,mouthSmile_R=.8,...))   (35 names in ict.npz En)
+          or V=H['neutral']+sum(w*E[En.index(name)])
+Textures (2048, ICT UVs; face.png = material 0, back.png = material 1 with u-1): face.png face_n.png back.png back_n.png eye.png lash.png tone.npy (BGR skin tone for hands)
+face.png/back.png already hold the painted buzz-cut scalp in near-black, with a side fade.
+Repaint: python skin.py OUTDIR smirk hair_col=(225,222,216) brow_col=(30,21,17) ...  (~1 min) or from skin import skin,hairfield,hairfade; skin(out,V,ao_v=H['ao'],**params). Parameters: DEFAULTS in skin.py
+  (tone, red, mottle, freckles, moles, lips, lip_amt, brow_*, stubble, hair_col, scalp, hairline, fade, iris, lash, ao, pores, lines). scalp=0 gives bare skin.
+hairfield(p) wants ICT MEAN-head positions (ict.npz v), not the designed vertices.
+Eye uv: 70 degrees per half texture, same as c08/build.py. lash.png: strips root at bottom, ICT mat 11 uv-[6,0].
+READY2: slimmer face (narrower cheeks, jaw, chin, neck; lower face 4 mm longer), stronger smirk; same vertex order and UVs, so reload head.npz and the PNGs. head(8,EMILIO,...) applies EMILIO_SCULPT by itself.
+Software preview: python preview.py TEXDIR out.png [neutral|smirk]. Another person: from shape import head; head(seed, targets in SD, expression).

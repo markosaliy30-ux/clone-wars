@@ -1,0 +1,5 @@
+Hoodie: elvs_hooded_sweat_jacket1, Elvaerwyn, CC BY (reshaped, retextured)
+Trainers: culturalibre_sneakers, culturalibre (original by yanix), CC BY (recoloured)
+Cargo trousers: cortu_cargo_pants, Cortu, CC0 (recoloured)
+Body base, hands, rig: MakeHuman / MPFB, CC0
+Face base: ICT FaceKit, USC ICT, MIT

@@ -1,0 +1,6 @@
+Sweater (toigo_fisherman_sweater) - MRT - CC0, modified (refitted, recoloured)
+Trousers (cortu_cargo_pants) - Cortu - CC0, modified
+Face base mesh and shapes - ICT FaceKit, USC Institute for Creative Technologies - MIT
+Body proportions, rig, hands, hand skin crop - MakeHuman / MPFB - CC0
+Trainers (culturalibre_sneakers) - culturalibre, original by yanix - CC BY, modified (recoloured)
+Face texture projected from the portrait supplied by the project owner. Braids, lashes and necklace made for this project.

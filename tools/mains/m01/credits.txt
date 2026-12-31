@@ -1,0 +1,7 @@
+Hooded coat base | elvs_hooded_sweat_jacket1, Elvaerwyn | CC BY (cut open, padded, lengthened, retextured)
+Shirt collar, tie, jumper base | elvs_male_shirt_tie_tucked1, Elvaerwyn | CC BY (split, reshaped, retextured)
+Trousers | mindfront_male_trousers_2, Mindfront (Sweden) | CC BY 4.0 (recoloured)
+Shoes | mindfront_shoes_oxford_male, Mindfront (Sweden) | CC BY 4.0 (recoloured)
+Body shape, hands, hand skin, rig | MakeHuman / MPFB | CC0
+Head base mesh, lashes | USC ICT FaceKit | MIT
+Face design, skin, eyes, buzz cut, zip, snaps, fabrics | made for this project

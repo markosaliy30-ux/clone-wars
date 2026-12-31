@@ -1,0 +1,41 @@
+// Ceecee's looks: mirror glass, shards, streams of coloured light, the swirl of borrowed power and the sphere of everyone's colours. One draw call each.
+import * as T from 'three';
+const V=T.Vector3,TAU=Math.PI*2;export const PINK='#ff7ad9',PALE='#ffe3f6';
+const ADD={transparent:true,depthWrite:false,fog:false,toneMapped:false,side:T.DoubleSide,blending:T.CustomBlending,blendSrc:T.OneFactor,blendDst:T.OneMinusSrcAlphaFactor},END='\n#include <colorspace_fragment>\n}';
+const NOISE='float h1(float n){return fract(sin(n)*43758.5453);}float h2(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5);}float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+1.),f.x),f.y);}';
+const mesh=(g,o,order=6)=>{const m=new T.Mesh(g,new T.ShaderMaterial({...ADD,...o}));m.frustumCulled=false;m.renderOrder=order;m.u=m.material.uniforms;return m};
+// -- strips: s runs 0..1 along the ribbon, w -1..1 across, k = which ribbon --
+const strip=(rows,ribbons=1)=>{const g=new T.BufferGeometry,p=[],x=[];for(let k=0;k<ribbons;k++){const b=k*(rows+1)*2;for(let i=0;i<=rows;i++)p.push(i/rows,-1,k,i/rows,1,k);for(let i=0;i<rows;i++){const a=b+i*2;x.push(a,a+1,a+2,a+1,a+3,a+2)}}g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setIndex(x);return g};
+const S1=strip(36),S3=strip(30,3);
+const flow='float e=1.-w*w;float f=n2(vec2(s*9.-t*7.+k*5.,w*1.6+k*3.));float core=pow(e,7.);float a=(pow(e,1.6)*(.25+.9*f*f)+core*.8)*env;vec3 c=col*a*1.05+vec3(1.)*core*env*wh;gl_FragColor=vec4(c*op,0.);';
+// Light that streams from a to b. u.a, u.b ends; u.bend how it curves; u.from/u.to = which part of the way is lit (0..1)
+export function stream(fx,color,{width=.13,bend=[0,1,0],twist=0,phase=0,white=.45}={}){return mesh(S1,{uniforms:{col:{value:new T.Color(color)},t:fx.time,op:{value:1},a:{value:new V},b:{value:new V},bend:{value:new V(...bend)},wd:{value:width},lo:{value:0},hi:{value:1},tw:{value:twist},ph:{value:phase},wh:{value:white}},
+ vertexShader:`varying float s,w,k,env;uniform vec3 a,b,bend;uniform float wd,lo,hi,t,tw,ph;vec3 P(float x){vec3 d=b-a;vec3 r=normalize(cross(d,vec3(.01,1.,.02)));vec3 u=normalize(cross(r,d));float q=sin(x*3.14159);float an=ph+x*9.-t*9.;return a+d*x+bend*q+(r*sin(x*11.-t*5.+ph)+u*cos(x*8.-t*4.+ph))*.10*q*(1.-step(.001,tw))+(r*cos(an)+u*sin(an))*tw*(.25+.75*q);}
+void main(){s=position.x;w=position.y;k=ph;float x=mix(lo,hi,s);vec3 p=P(x),n=P(x+.01)-p;vec4 e=viewMatrix*vec4(p,1.);vec3 d=(viewMatrix*vec4(n,0.)).xyz;vec3 side=normalize(cross(d,e.xyz)+vec3(1e-5));env=smoothstep(0.,.12,s)*smoothstep(1.,.8,s);e.xyz+=side*w*wd*(.35+.65*smoothstep(0.,.8,s));gl_Position=projectionMatrix*e;}`,
+ fragmentShader:NOISE+'varying float s,w,k,env;uniform vec3 col;uniform float t,op,wh;void main(){'+flow+END})}
+// Somebody's colour circling round a body: three ribbons climbing in a spiral
+export function swirl(fx,color){return mesh(S3,{uniforms:{col:{value:new T.Color(color)},t:fx.time,op:{value:1},r:{value:.62},hot:{value:0}},
+ vertexShader:`varying float s,w,k,env;uniform float t,r;vec3 P(float x,float q){float an=x*5.4+q*2.0944-t*3.4;float y=x*1.95+.06*sin(t*2.+q*2.);float rr=r*(.72+.34*sin(x*3.14159)+.06*sin(t*3.+x*7.+q));return vec3(sin(an)*rr,y,cos(an)*rr);}
+void main(){s=position.x;w=position.y;k=position.z;vec3 p=P(s,k),n=P(s+.01,k)-p;vec4 e=modelViewMatrix*vec4(p,1.);vec3 d=(modelViewMatrix*vec4(n,0.)).xyz;vec3 side=normalize(cross(d,e.xyz)+vec3(1e-5));env=smoothstep(0.,.25,s)*smoothstep(1.,.6,s)*(.6+.4*sin(t*2.3+k*2.1));e.xyz+=side*w*.075*(.4+.6*sin(s*3.14159));gl_Position=projectionMatrix*e;}`,
+ fragmentShader:NOISE+'varying float s,w,k,env;uniform vec3 col;uniform float t,op,hot;const float wh=.4;void main(){'+flow.replace('gl_Frag','c+=hot*(col*.6+.3)*pow(e,3.)*env;gl_Frag')+END},5)}
+// -- broken mirror: triangles that fly apart, each catching the light in turn --
+const SH=(()=>{const g=new T.BufferGeometry,p=[],c=[],d=[],n=64;let s=7;const R=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<n;i++){const a=R()*TAU,q=Math.sqrt(R()),x=Math.sin(a)*q,y=Math.cos(a)*q,z=.10+R()*.20,o=R()*TAU;const dx=[R()-.5,R()-.5,R()],sd=R();for(let j=0;j<3;j++){const b=o+j*TAU/3+(R()-.5)*.8,l=z*(.6+R()*.7);p.push(Math.sin(b)*l,Math.cos(b)*l,0);c.push(x,y,sd);d.push(...dx)}}g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('c',new T.Float32BufferAttribute(c,3));g.setAttribute('d',new T.Float32BufferAttribute(d,3));return g})();
+// u.life 0..1. push = metres forward (local +z), wide = metres sideways, size = size of the pane, tall = its height against its width
+export function shards(fx,color,{push=4,wide=1.5,tall=1.35,g=1.2}={}){return mesh(SH,{uniforms:{col:{value:new T.Color(color)},t:fx.time,op:{value:1},life:{value:0},pw:{value:new T.Vector4(push,wide,tall,g)}},
+ vertexShader:`attribute vec3 c,d;varying vec3 n,e;varying float sd;uniform float life;uniform vec4 pw;vec3 rot(vec3 v,vec3 k,float a){return v*cos(a)+cross(k,v)*sin(a)+k*dot(k,v)*(1.-cos(a));}
+void main(){sd=c.z;float l=1.-pow(1.-life,2.6);vec3 k=normalize(d-vec3(0.,0.,.5)+.01);float an=l*(5.+c.z*14.);vec3 p=rot(position*(1.-life*life),k,an)+vec3(c.x,c.y*pw.z,0.);p.xy+=(c.xy+d.xy*1.4)*pw.y*l;p.z+=(d.z*.9+.1)*pw.x*l;n=normalize(normalMatrix*rot(vec3(0.,0.,1.),k,an));vec4 w=modelMatrix*vec4(p,1.);w.y-=pw.w*life*life*(.6+c.z);vec4 v=viewMatrix*w;e=v.xyz;gl_Position=projectionMatrix*v;}`,
+ fragmentShader:`varying vec3 n,e;varying float sd;uniform vec3 col;uniform float op,life;void main(){float f=abs(dot(normalize(n),normalize(-e)));float g=pow(f,14.);vec3 c=mix(col*.55,vec3(1.,.96,1.),.25+.4*fract(sd*7.))*(.35+.5*f)+vec3(1.4)*g;float a=(1.-life*life)*op;gl_FragColor=vec4(c*a,a*.45);`+END})}
+// The mirror: an oval of silver glass with a glowing rim. u.show 0..1 opens it, u.crack 0..1
+const Q=new T.PlaneGeometry(2,2);
+export function pane(fx,color=PINK){return mesh(Q,{uniforms:{col:{value:new T.Color(color)},t:fx.time,op:{value:1},show:{value:0},crack:{value:0}},
+ vertexShader:'varying vec2 q;varying vec3 e;void main(){q=position.xy;vec4 v=modelViewMatrix*vec4(position.x,position.y*1.35,0.,1.);e=v.xyz;gl_Position=projectionMatrix*v;}',
+ fragmentShader:NOISE+`varying vec2 q;varying vec3 e;uniform vec3 col;uniform float t,op,show,crack;void main(){float r=length(q)/max(show,.01);if(r>1.)discard;float px=fwidth(r)+1e-5;float rim=smoothstep(px*1.5+.02,px*.3,abs(r-.95))+.55*smoothstep(px*1.5+.012,px*.3,abs(r-.88))+.5*exp(-abs(r-.92)*16.);
+float b=q.x*.8+q.y*.55;float glint=smoothstep(.13,.0,abs(fract(b*.7-t*.9)-.5)-.02)*.5+smoothstep(.03,.0,abs(fract(b*.7-t*.9+.17)-.5))*.45;vec3 glass=mix(vec3(.52,.50,.62),vec3(.98,.93,1.),smoothstep(-.9,.9,q.y+.25*sin(q.x*3.+t)))*.55+glint*vec3(1.);float in_=step(r,.93);
+float an=atan(q.x,q.y);float ck=0.;for(int i=0;i<7;i++){float f=float(i);float d=abs(sin((an-h1(f+2.)*6.28)*.5+.12*sin(r*9.+f*4.)))*r;ck+=smoothstep(.02,.0,d)*step(r,crack*1.2);}
+vec3 c=glass*in_*.75+col*(rim*1.25+.12)+ck*vec3(1.);float a=clamp(in_*.55+rim*.5,0.,1.);gl_FragColor=vec4(c*op,a*op);`+END},5)}
+// Everybody's colours in one sphere. cols = list of css colours
+const B=new T.SphereGeometry(1,36,24);
+export function orb(fx,cols){const C=Array.from({length:8},(_,i)=>new T.Color(cols[i%cols.length]));return mesh(B,{uniforms:{cs:{value:C},n:{value:cols.length},t:fx.time,op:{value:1},hot:{value:0}},
+ vertexShader:'varying vec3 o,n,e;void main(){o=position;n=normalize(normalMatrix*normal);vec4 v=modelViewMatrix*vec4(position,1.);e=v.xyz;gl_Position=projectionMatrix*v;}',
+ fragmentShader:NOISE+`varying vec3 o,n,e;uniform vec3 cs[8];uniform float n_,t,op,hot;void main(){float f=1.-abs(dot(normalize(n),normalize(-e)));float an=atan(o.x,o.z)/6.28318+.5;float tw=an+o.y*.55+t*.35+(n2(o.xy*2.6+t*.8)+n2(o.zy*2.4-t*.7)-1.)*.22;float x=fract(tw)*8.;int i=int(floor(x));int j=i==7?0:i+1;vec3 a=cs[i],b=cs[j];vec3 c=mix(a,b,smoothstep(.55,1.,fract(x)));float band=.35+.65*pow(abs(sin(x*3.14159)),.7);float wisp=n2(vec2(tw*22.,o.y*5.-t*3.));
+vec3 l=c*(band*(.16+.62*wisp*wisp)+pow(f,1.8)*.75)+vec3(1.)*pow(1.-f,9.)*(.10+hot*.7)+vec3(1.)*pow(f,7.)*.4+hot*c*.45;gl_FragColor=vec4(l*op,op*(.62-.3*f));`.replace('uniform float n_,','uniform float ')+END})}

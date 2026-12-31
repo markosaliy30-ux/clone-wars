@@ -1,0 +1,6 @@
+Coat (torso and sleeve base): toigo_fisherman_sweater, MRT (Toigo), CC0, reshaped and retextured
+Trousers: toigo_wool_pants, MRT (Toigo), CC0, reshaped and retextured
+Boots: culturalibre_male_boots, culturalibre, CC0, cut down and recoloured
+Body shape, hands, hand skin, rig: MakeHuman / MPFB, CC0
+Face base: ICT FaceKit, USC ICT, MIT (identity and skin made for this project)
+Skirt, collar, cuffs, belt, storm-spiral clasp, blindfold, hair: made for this project

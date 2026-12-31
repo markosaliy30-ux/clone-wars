@@ -1,0 +1,6 @@
+Sukanemi (m02)
+Body shape, arms, hands, rig, hand skin crop | MakeHuman / MPFB | CC0
+Face, teeth, eyeballs (mesh base) | ICT FaceKit, USC ICT | MIT
+Emilio head shape and skin paint | made for this project (mains/emilio_head)
+Robe, trousers, sash, collar, tabi, sandals, hair, markings and their textures | made for this project
+No clothing pack assets are used.

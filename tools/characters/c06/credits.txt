@@ -1,0 +1,7 @@
+Base body, hands, skeleton, hand skin (MakeHuman / young_caucasian_female, cropped to the hands) - MakeHuman team - CC0
+Sweater mesh: toigo_fisherman_sweater - MRT - CC0
+Jeans: punkduck_male_classic_jeans - punkduck - CC BY 4.0
+Shoes: culturalibre_sneakers - culturalibre, original by yanix - CC BY
+Face, eyes, teeth base mesh: ICT-FaceKit - USC Institute for Creative Technologies - MIT licence (not CC; keep its notice)
+Face texture: from the AI-generated portrait supplied by the project owner
+Hair, earrings, knit texture: made for this project

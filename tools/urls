@@ -1,0 +1,13 @@
+https://files.makehumancommunity.org/asset_packs/shirts02/shirts02_ccby.zip packs/shirts02.zip
+https://files.makehumancommunity.org/asset_packs/pants01/pants01_cc0.zip packs/pants01.zip
+https://files.makehumancommunity.org/asset_packs/pants02/pants02_ccby.zip packs/pants02.zip
+https://files.makehumancommunity.org/asset_packs/shoes02/shoes02_ccby.zip packs/shoes02.zip
+https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip packs/system.zip
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/african-male-young.target mh/t/african.target
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/universal-male-young-averagemuscle-averageweight.target mh/t/avg.target
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/universal-male-young-averagemuscle-maxweight.target mh/t/heavy.target
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/universal-male-young-maxmuscle-averageweight.target mh/t/muscle.target
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/targets/macrodetails/height/male-young-averagemuscle-averageweight-maxheight.target mh/t/tall.target
+https://raw.githubusercontent.com/makehumancommunity/mpfb2/master/src/mpfb/data/rigs/standard/rig.game_engine.json mh/rig.json
+https://raw.githubusercontent.com/makehumancommunity/mpfb2/master/src/mpfb/data/rigs/standard/weights.game_engine.json mh/weights.json
+https://raw.githubusercontent.com/google-ai-edge/mediapipe/master/mediapipe/modules/face_geometry/data/canonical_face_model.obj mh/canon.obj

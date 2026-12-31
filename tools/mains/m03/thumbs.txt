@@ -1,0 +1,12 @@
+shirts01/clothes/toigo_fisherman_sweater
+shirts02/clothes/mindfront_cardigan_long_open_front
+shirts02/clothes/mindfront_lusekofta
+system/clothes/male_elegantsuit01
+shirts02/clothes/mindfront_knitted_sweater_01
+pants01/clothes/toigo_wool_pants
+pants02/clothes/mindfront_male_trousers_1
+pants02/clothes/elvs_male_trouser
+shoes01/clothes/culturalibre_male_boots
+shoes01/clothes/toigo_ankle_boots_male
+shoes01/clothes/culturalibre_hero_boots_1
+shoes01/clothes/culturalibre_hero_boots_3

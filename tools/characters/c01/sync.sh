@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; cp bake.py tex.py mkbuild.py build_c09.py hairsec.py sweater.py glasses.py hairfield.py shape.py pose.py teethrow.py wrist.py meas.py go.sh shot.js sheet.py site/index.html ../c06/ && mv ../c06/index.html ../c06/site/index.html
