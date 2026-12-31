@@ -4,7 +4,7 @@ import {CAST,MAX_PLAYERS} from './src/cast.js';
 const ROOT=path.dirname(fileURLToPath(import.meta.url)),PORT=+process.env.PORT||8080;
 const MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.glb':'model/gltf-binary','.jpg':'image/jpeg','.png':'image/png','.webp':'image/webp','.txt':'text/plain; charset=utf-8','.mp3':'audio/mpeg'};
 const OPEN=/^\/(index\.html|license\.txt|dist\/[\w.-]+\.js|(models|thumbs|sounds)\/[\w\/.-]+|assets\/[\w\/.-]+)$/; // only these are served
-const file=u=>path.join(ROOT,/^\/(models|thumbs)\//.test(u)?'../roster':'',u); // models and pictures live in roster/
+const file=u=>path.join(ROOT,u);
 const srv=http.createServer((q,r)=>{let u;try{u=decodeURIComponent(q.url.split('?')[0])}catch{r.writeHead(400).end();return}
  if(u==='/')u='/index.html';if(!OPEN.test(u)||u.includes('..')){r.writeHead(404).end('Not found');return}
  fs.stat(file(u),(e,s)=>{if(e||!s.isFile()){r.writeHead(404).end('Not found');return}
