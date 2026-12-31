@@ -1,4 +1,6 @@
-# London Souls
+# clone-wars
+
+**London Souls**
 
 A souls-like boss game for the browser. Up to 8 friends join with a room code and fight together in the ruins of London. Based on our own anime.
 
