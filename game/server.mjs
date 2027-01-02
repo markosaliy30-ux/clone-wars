@@ -33,4 +33,4 @@ wss.on('connection',ws=>{let R=null,me=null,budget=240;const tick=setInterval(()
  });
  ws.on('close',()=>{clearInterval(tick);if(!R)return;R.players.delete(me.id);if(!R.players.size){rooms.delete(R.code);return}if(R.host===me.id)R.host=R.players.keys().next().value;cast(R,{t:'left',id:me.id});cast(R,roster(R))})});
 setInterval(()=>{for(const w of wss.clients){if(!w.alive){w.terminate();continue}w.alive=false;w.ping()}},15000);
-srv.listen(PORT,()=>console.log('London Souls on http://localhost:'+PORT));
+srv.listen(PORT,()=>console.log('Clone Wars on http://localhost:'+PORT));

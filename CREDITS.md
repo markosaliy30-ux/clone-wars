@@ -18,3 +18,5 @@ Keep this list with the game. All CC BY items were modified.
 - Gojemi's boots (culturalibre_male_boots): culturalibre, CC0
 - Cyberevan's trainers (culturalibre_sneakers): culturalibre, original by yanix, CC BY; trousers (cortu_cargo_pants): Cortu, CC0
 - Main character faces, skins, hair, Sukanemi's and Marko's clothes, machine parts and effects: made for this project
+- PeerJS (connects players in a room): Michelle Bu and Eric Zhang, MIT: https://github.com/peers/peerjs/blob/master/LICENSE
+- three.js: three.js authors, MIT: https://github.com/mrdoob/three.js/blob/dev/LICENSE
