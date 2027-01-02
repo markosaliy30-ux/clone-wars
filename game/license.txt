@@ -1,3 +1,9 @@
+Clone Wars: credits and licences
+================================
+
+Lettering: Rubik (Hubert and Fischer, Meir Sadan, Cyreal, Daniel Grumer, Omaima Dajani) and Rubik Dirt (NaN, Luke Prowse), Barlow and Barlow Condensed (Jeremy Tribby).
+All under the SIL Open Font License 1.1, https://openfontlicense.org, loaded from Google Fonts.
+
 MIT License
 
 Copyright (c) 2020 USC Institute for Creative Technologies
@@ -22,6 +28,7 @@ SOFTWARE.
 
 
 three.js, Copyright 2010-2025 three.js authors, MIT License: https://github.com/mrdoob/three.js/blob/dev/LICENSE
+PeerJS, Copyright 2015 Michelle Bu and Eric Zhang, MIT License: https://github.com/peers/peerjs/blob/master/LICENSE
 
 
 ==== SOUND CREDITS ====
@@ -47,14 +54,14 @@ The name in brackets says which pack a sound is in. Our sounds are listed after 
 
 | Original | Credit | Page | Used in |
 |---|---|---|---|
-| Black Growler Steam Vent (`yell-NorrisBlackGrowler.mp3`) | NPS/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-blackgrowler.htm | m_burst (c01.mp3), loop_mind (c04.mp3), pam_light (c07.mp3), m1end (m01.mp3), m04_roar (m04.mp3), m5space (m05.mp3) |
-| Bald eagle recording (YELLBAEA20160912T07ms) (`yell-YELLBAEA20160912T07ms.mp3`) | NPS & MSU Acoustic Atlas/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-goldeneagle.htm | c06_cry (c06.mp3) |
-| Bald eagle recording (YELLEagle140829) (`yell-YELLEagle140829.mp3`) | NPS & MSU Acoustic Atlas/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-goldeneagle.htm | c06_cry (c06.mp3) |
-| Grizzly bear vocalizations (`yell-YELLGrizzlyBearVocalizations20160520Android1.mp3`) | NPS/Dan Bergum, NPS & MSU Acoustic Atlas/Jennifer Jerrett (page credits) | https://www.nps.gov/yell/learn/photosmultimedia/grizzlysounds.htm | c06_growl (c06.mp3), c06_roar (c06.mp3), c06_shift (c06.mp3), c06_snarl (c06.mp3), void_in (c07.mp3), crawler_wind (core.mp3) and 4 more |
-| Bison (`yell-YELLMM8K2005914Bison.mp3`) | NPS/Jennifer Jerrett, NPS/Shan Burson (page credits) | https://www.nps.gov/yell/learn/photosmultimedia/sounds-bison.htm | c06_roar (c06.mp3), mig_shout (c09.mp3), giant_death (core.mp3), giant_groan (core.mp3), m2growl (m02.mp3) |
-| Bison (`yell-YELLMM8K2005918Bison.mp3`) | NPS/Jennifer Jerrett, NPS/Shan Burson (page credits) | https://www.nps.gov/yell/learn/photosmultimedia/sounds-bison.htm | giant_groan (core.mp3) |
-| Maple Fire, 2016 (`yell-YELLMapleFire20160814T04ms3.mp3`) | NPS/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-fire.htm | fire_loop (world.mp3) |
-| Maple Fire, 2016 (`yell-YELLMapleFire20160814T08ms.mp3`) | NPS/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-fire.htm | c06_fire (c06.mp3), c06_nova (c06.mp3), fire_loop (world.mp3) |
+| Black Growler Steam Vent (`yell-NorrisBlackGrowler.mp3`) | NPS/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-blackgrowler.htm | c01.mp3: m_burst; c04.mp3: loop_mind; c07.mp3: pam_light; m01.mp3: m1end; m04.mp3: m04_roar; m05.mp3: m5space; m05x.mp3: m05_climb, m05_cone, m05_tear |
+| Bald eagle recording (YELLBAEA20160912T07ms) (`yell-YELLBAEA20160912T07ms.mp3`) | NPS & MSU Acoustic Atlas/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-goldeneagle.htm | c06.mp3: c06_cry |
+| Bald eagle recording (YELLEagle140829) (`yell-YELLEagle140829.mp3`) | NPS & MSU Acoustic Atlas/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-goldeneagle.htm | c06.mp3: c06_cry |
+| Grizzly bear vocalizations (`yell-YELLGrizzlyBearVocalizations20160520Android1.mp3`) | NPS/Dan Bergum, NPS & MSU Acoustic Atlas/Jennifer Jerrett (page credits) | https://www.nps.gov/yell/learn/photosmultimedia/grizzlysounds.htm | bossa.mp3: boss_claw_wind, boss_doom, boss_doom_wind, boss_face, boss_phase, boss_rage, boss_read, boss_slam_wind, boss_take, boss_totsa_die, boss_totsa_growl, boss_totsa_hurt, boss_totsa_laugh, boss_totsa_roar; bossb.mp3: boss_fib_free, boss_fib_hit, boss_fibberish, boss_final_die, boss_final_scream; bossc.mp3: boss_split, boss_stagger; bossu.mp3: boss_fib, boss_fib_wind, boss_totsa_breath; c06.mp3: c06_growl, c06_roar, c06_shift, c06_snarl; c07.mp3: c07_end, c07_flick, c07_spread, void_in; core.mp3: crawler_wind, giant_groan; m02.mp3: m2all, m2growl, m2warp |
+| Bison (`yell-YELLMM8K2005914Bison.mp3`) | NPS/Jennifer Jerrett, NPS/Shan Burson (page credits) | https://www.nps.gov/yell/learn/photosmultimedia/sounds-bison.htm | bossa.mp3: boss_claw_wind, boss_doom, boss_doom_wind, boss_face, boss_phase, boss_rage, boss_read, boss_slam_wind, boss_take, boss_totsa_die, boss_totsa_growl, boss_totsa_hurt, boss_totsa_laugh, boss_totsa_roar; bossb.mp3: boss_final_scream; bossc.mp3: boss_split, boss_stagger; bossu.mp3: boss_totsa_breath; c06.mp3: c06_roar; c07.mp3: c07_drag; c09.mp3: mig_shout; core.mp3: giant_death, giant_groan; m02.mp3: m2growl |
+| Bison (`yell-YELLMM8K2005918Bison.mp3`) | NPS/Jennifer Jerrett, NPS/Shan Burson (page credits) | https://www.nps.gov/yell/learn/photosmultimedia/sounds-bison.htm | core.mp3: giant_groan |
+| Maple Fire, 2016 (`yell-YELLMapleFire20160814T04ms3.mp3`) | NPS/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-fire.htm | world.mp3: fire_loop |
+| Maple Fire, 2016 (`yell-YELLMapleFire20160814T08ms.mp3`) | NPS/Jennifer Jerrett | https://www.nps.gov/yell/learn/photosmultimedia/sounds-fire.htm | c06.mp3: c06_fire, c06_nova; world.mp3: fire_loop |
 
 ## Public domain: NASA Launch Audio
 
@@ -62,8 +69,8 @@ Public Domain Mark. https://archive.org/details/NasaLaunchAudio
 
 | Original | Used in |
 |---|---|
-| `20-Nasa-Sts-74Launch.mp3` | amb_rumble (world.mp3) |
-| `24-Nasa-Titan4aLaunch.mp3` | c04_doom (c04.mp3), c04_quake (c04.mp3), c04_tear (c04.mp3), gj_rise (m03.mp3), m5boom (m05.mp3), m5sky (m05.mp3) |
+| `20-Nasa-Sts-74Launch.mp3` | world.mp3: amb_rumble |
+| `24-Nasa-Titan4aLaunch.mp3` | bossa.mp3: boss_doom_wind, boss_slam_wind, boss_totsa_growl, boss_totsa_roar; bossb.mp3: boss_shadow; bossc.mp3: boss_gate, boss_heaven_wind, boss_storm; bossu.mp3: boss_flame; c03.mp3: c03_volley; c04.mp3: c04_doom, c04_quake, c04_tear; c07.mp3: c07_spread; c09.mp3: c09_after, c09_street; m03.mp3: gj_rise; m05.mp3: m5boom, m5sky; m05x.mp3: m05_after, m05_boom, m05_cone |
 
 ## CC0 1.0: The Free Firearm Sound Effects Library, Still North Media
 
@@ -71,11 +78,11 @@ https://archive.org/details/the-free-firearm-sound-effects-library-by-still-nort
 
 | Original | Used in |
 |---|---|
-| `M_26P.wav` | m_burst (c01.mp3), t_stop (c02.mp3), riv_boom (c03.mp3), riv_snipe (c03.mp3), riv_weak (c03.mp3), c04_crash (c04.mp3) and 38 more |
-| `N_26P.wav` | riv_boomstick (c03.mp3) |
-| `N_30P.wav` | riv_boomstick (c03.mp3) |
-| `O_17P.wav` | riv_rocket (c03.mp3), riv_snipe (c03.mp3), m04_big (m04.mp3) |
-| `O_21P.wav` | riv_boomstick (c03.mp3) |
+| `M_26P.wav` | bossa.mp3: boss_bolt, boss_doom, boss_phase, boss_rage; bossb.mp3: boss_final_scream, boss_mithat_ground, boss_mithat_hit, boss_shadow, boss_shout, boss_slam_big; bossc.mp3: boss_gate, boss_heaven, boss_last, boss_slam, boss_slash; c01.mp3: m_burst; c02.mp3: t_stop; c03.mp3: c03_shot, c03_strike, c03_volley, riv_boom, riv_snipe, riv_weak; c04.mp3: c04_crash, c04_doom, c04_push, c04_tear; c06.mp3: c06_nova, c06_slam; c07.mp3: c07_drag, c07_end, pam_clap, pam_fly, pam_land, pam_light, pam_meteor, pam_punch, void_in, void_snap; c08.mp3: allin, jackpot; c09.mp3: c09_answer, c09_street, mig_big, mig_clap, mig_ground, mig_punch; core.mp3: boom, crawler_death, giant_death, heavy, slam; fight.mp3: fight_downslam, fight_finisher; m01.mp3: m1end; m02.mp3: m2all, m2warp; m03.mp3: gj_push, gj_sky, gj_zap; m04.mp3: m04_mega; m05.mp3: m5bite, m5boom, m5break, m5foot, m5ten; m05x.mp3: m05_boom, m05_climb, m05_cone, m05_tear; ui.mp3: ui_start; world.mp3: far_boom; music: mu_heaven, mu_hope, mu_intro, mu_slain, mu_summon, mu_totsa, mu_villains, mu_waltz, mu_win |
+| `N_26P.wav` | c03.mp3: c03_strike, c03_volley, riv_boomstick |
+| `N_30P.wav` | c03.mp3: riv_boomstick |
+| `O_17P.wav` | c03.mp3: c03_shot, c03_volley, riv_rocket, riv_snipe; m04.mp3: m04_big |
+| `O_21P.wav` | c03.mp3: c03_volley, riv_boomstick |
 
 ## CC0 1.0: The Complete Designer's Choice SFX Collection, Nicholas A. Judy
 
@@ -83,129 +90,158 @@ https://archive.org/details/designers-choice-complete . Credit is not required; 
 
 | Original | Used in |
 |---|---|
-| AIRMisc-Samsung Galaxy Smartphone_Ventillation Whistling, Wind Element | amb_city (amb.mp3) |
-| ANMLRept-Blue Snowball Microphone_Snake Strike | crawler_wind (core.mp3) |
-| BELLLrg-Samsung Galaxy Smartphone, CU_Cool Spring Baptist Church, Ringing, Pulley Squeaks | c04_bell (c04.mp3) |
-| BELLMisc-Blue Snowball Microphone, CU_Meditation Chime, Ring | m_back (c01.mp3), m_burst (c01.mp3), m_got (c01.mp3), m_hit (c01.mp3), m_note (c01.mp3), m_poof (c01.mp3) and 32 more |
-| BELLMisc-Samsung Galaxy Smartphone, CU_Bicycle, Ring | jackpot (c08.mp3) |
-| BELLMisc-Samsung Galaxy Smartphone, CU_Ship, Ringing | c04_bell (c04.mp3) |
-| CERMBrk-Samsung Galaxy Smartphone, CU_Mug, Ceramic, Small, Break | m_burst (c01.mp3), m_glass (c01.mp3), m_over (c01.mp3), c04_crash (c04.mp3), smash (core.mp3), m5glass (m05.mp3) and 1 more |
-| CERMImpt-Samsung Galaxy Smartphone, CU_Brick, Drop | m_burst (c01.mp3), t_stop (c02.mp3), riv_boom (c03.mp3), c04_crash (c04.mp3), c04_doom (c04.mp3), c04_lift (c04.mp3) and 44 more |
-| CLOCKChim-Samsung Galaxy Smartphone, CU_Grandfather Clock Chimes, Strikes 12 O' Clock | t_back (c02.mp3), t_chime (c02.mp3), t_slow (c02.mp3), t_stop (c02.mp3) |
-| CLOCKMech-Blue Snowball Microphone_Stopwatch, Wind, Start, Tick, Stop | t_wind (c02.mp3) |
-| CLOCKMech-Samsung Galaxy Smartphone, CU_Grandfather Clock Winding | t_wind (c02.mp3) |
-| CLOCKMech-Samsung Galaxy Smartphone, CU_Metal Kitchen Cooking Timer, Ringing | jackpot (c08.mp3) |
-| CLOCKMech-Samsung Galaxy Smartphone, CU_Metal Kitchen Cooking Timer, Ticking | t_tick (c02.mp3) |
-| CLOCKTick-Blue Snowball Microphone, CU_Large, Alarm, Looped | t_back (c02.mp3), t_chime (c02.mp3), t_echo (c02.mp3), t_fast (c02.mp3), t_hit (c02.mp3), t_slow (c02.mp3) and 4 more |
-| CLOTHFlp-Blue Snowball Microphone, CU_Flag, Large, Flapping | c06_back (c06.mp3), c06_feather (c06.mp3), c06_wing (c06.mp3), cloth (core.mp3) |
-| CLOTHImpt-Blue Snowball Microphone, CU_Glove Slap | hurt (core.mp3) |
-| CLOTHImpt-Samsung Galaxy Smartphone, CU_Swish, Impact, Fight | punch (core.mp3) |
-| COMStatic-Blue Snowball Microphone, CU_AM Radio, Buzzing, Nickelodeon Time Blaster | m04_radio (m04.mp3), m04_scan (m04.mp3) |
-| DSGNTonl-Blue Snowball Microphone_Straw Presence, Looped | c04_hold (c04.mp3) |
-| DSGNWhsh-Blue Snowball Microphone, CU_Straw Whooshes, Multiple Takes | m_back (c01.mp3), m_note (c01.mp3), m_reach (c01.mp3), c04_flick (c04.mp3), c04_grip (c04.mp3), c06_back (c06.mp3) and 8 more |
-| ELECArc-Samsung Galaxy Smartphone, CU_Tesla Coil, Sparking, Bursts | m_over (c01.mp3), m2skip (m02.mp3), gj_block (m03.mp3), gj_draw (m03.mp3), gj_flick (m03.mp3), gj_push (m03.mp3) and 12 more |
-| ELECBuzz-Samsung Galaxy Smartphone, CU_Ballast, Hum | m04_hum (m04.mp3) |
-| FEETHmn-Blue Snowball Microphone_Footsteps, On Wood, Simulated | step_wood (core.mp3) |
-| FEETHmn-Samsung Galaxy Smartphone, CU_Cold Puddle, Splashes | step_water (core.mp3) |
-| FEETHmn-Samsung Galaxy Smartphone, CU_Footsteps, Snow, Crunchy | hit_dummy (core.mp3) |
-| FEETHmn-Samsung Galaxy Smartphone, MCU_Footsteps On Concrete | step (core.mp3), step_metal (core.mp3), step_stone (core.mp3), step_wood (core.mp3) |
-| FEETHmn-Samsung Galaxy Smartphone, MCU_Running, Rocky Road | jump (core.mp3), land (core.mp3), step_rubble (core.mp3) |
-| FEETHmn-Samsung Galaxy Smartphone_Walking Upstairs, Reverberant Hallway, Looped | step (core.mp3), step_stone (core.mp3) |
-| FGHTBf-Samsung Galaxy Smartphone, CU_Bodyfall, On Grass | c06_slam (c06.mp3), down (core.mp3) |
-| FGHTImpt-Blue Snowball Microphone, CU_Smacks | m_hit (c01.mp3), t_hit (c02.mp3), heavy (core.mp3), punch (core.mp3), punch_m (core.mp3), m1echo (m01.mp3) and 4 more |
-| FGHTImpt-Samsung Galaxy Smartphone, CU_Boxing Glove Hits | m_glass (c01.mp3), m_hit (c01.mp3), m_poof (c01.mp3), t_echo (c02.mp3), t_hit (c02.mp3), riv_slice (c03.mp3) and 23 more |
-| FIREBurn-Samsung Galaxy Smartphone, CU_Campfire Crackling | amb_city (amb.mp3), fire_loop (world.mp3) |
-| FOLYFeet-Samsung Galaxy Smartphone, MCU_Skids, Rocky Road | dodge (core.mp3) |
-| FRWKRec-Samsung Galaxy Smartphone, CU_Fireworks, Sizzle, Crackle, Whistle | riv_rocket (c03.mp3), m04_rocket (m04.mp3) |
-| FRWKRec-Samsung Galaxy Smartphone, CU_Snappers Snapping | gj_flick (m03.mp3), gj_snap (m03.mp3), m5crackle (m05.mp3) |
-| FRWKRec-Samsung Galaxy Smartphone, CU_Sparkler Sparkling, Fuse Burning, Looped | m04_burn (m04.mp3) |
-| GAMECas-Blue Snowball Microphone, CU_Slot Machine, Antique, Barrels Spinning, X3 | c08_stop (c08.mp3), win (c08.mp3) |
-| GAMECas-Blue Snowball Microphone, CU_Slot Machine, Antique, Lever Pulls | c08_clunk (c08.mp3), c08_drum (c08.mp3) |
-| GAMECas-Samsung Galaxy Smartphone, CU_Spin To Win Wheel | c08_tock (c08.mp3), reel (c08.mp3), tick (c08.mp3), m04_casino (m04.mp3) |
-| GOREBone-Blue Snowball Microphone, MCU_Breaking Bones, Simulated Using Celery Sticks | void_snap (c07.mp3), mig_punch (c09.mp3), heavy (core.mp3), punch_m (core.mp3), m1hit (m01.mp3), m2rip (m02.mp3) |
-| HMNSkin-Blue Snowball Microphone, CU_Applause, Single Person, Clapping | mig_clap (c09.mp3) |
-| HMNSkin-Blue Snowball Microphone, CU_Claps, Slaps, Multiple | pam_clap (c07.mp3), c08_catch (c08.mp3), mig_big (c09.mp3), mig_block (c09.mp3), mig_clap (c09.mp3) |
-| ICEBrk-Samsung Galaxy Smartphone, CU_Breaking, X2 | m_glass (c01.mp3), m5bite (m05.mp3), m5break (m05.mp3), m5crackle (m05.mp3), m5glass (m05.mp3) |
-| MECHLock-Samsung Galaxy Smartphone, CU_Combination Lock, Locking | riv_scope (c03.mp3), riv_sheath (c03.mp3), riv_ult (c03.mp3), c08_clunk (c08.mp3), reel (c08.mp3), m04_no (m04.mp3) and 1 more |
-| MECHLock-Samsung Galaxy Smartphone, CU_Combination Lock, Unlocking | riv_full (c03.mp3), riv_reload (c03.mp3), riv_swap (c03.mp3), m04_lock (m04.mp3), m5lock (m05.mp3), ui_choose (ui.mp3) |
-| MECHLvr-Samsung Galaxy Smartphone, CU_Arcade Game, Lever | riv_pump (c03.mp3), riv_swap (c03.mp3), riv_ult (c03.mp3), m04_servo (m04.mp3) |
-| MECHRtch-Blue Snowball Microphone_Winch, Wind Up, Squeaky, Mechanical | m04_build (m04.mp3) |
-| METLFric-Samsung Galaxy Smartphone, CU_Metal, Screech, Loud, Annoying | c04_doom (c04.mp3), c04_hurl (c04.mp3), c04_lift (c04.mp3), c04_tear (c04.mp3) |
-| METLImpt-Blue Snowball Microphone_Metal, Clang 02 | void_in (c07.mp3), allin (c08.mp3), m04_casino (m04.mp3), m04_mega (m04.mp3), m5dies (m05.mp3), m5end (m05.mp3) and 1 more |
-| METLImpt-Blue Snowball Microphone_Metal, Clang 03 | c04_crash (c04.mp3), jackpot (c08.mp3), m2warp (m02.mp3), m5bite (m05.mp3), m5boom (m05.mp3), m5drain (m05.mp3) and 1 more |
-| METLImpt-Blue Snowball Microphone_Metal, Clang 04 | block (core.mp3), m04_big (m04.mp3), m5ten (m05.mp3) |
-| METLImpt-Blue Snowball Microphone_Metal, Clang 05 | block (core.mp3) |
-| METLImpt-Blue Snowball Microphone_Metal, Clang, Dull, Quiet | block (core.mp3), m04_down (m04.mp3) |
-| METLImpt-Blue Snowball Microphone_Metal, Clang, Small, Thin, Brassy, Asian Gong Ring | bigwin (c08.mp3), m1block (m01.mp3), m04_luck (m04.mp3), ui_choose (ui.mp3) |
-| METLImpt-Blue Snowball Microphone_Metal, Clang, Thin 01 | c04_crash (c04.mp3) |
-| METLImpt-Blue Snowball Microphone_Metal, Clank, Thin | c04_crash (c04.mp3), smash (core.mp3) |
-| METLImpt-Blue Snowball Microphone_Metal, Ping, Thin | riv_sheath (c03.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Air Conditioner Hit | step_metal (core.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Back Porch Railing Hit 01 | step_metal (core.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Back Porch Railing Hit 02 | step_metal (core.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Bang | smash (core.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Big Metal Pail, Clanks | c08_clunk (c08.mp3), dud (c08.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Giant Tub | c04_crash (c04.mp3), c04_doom (c04.mp3), void_pull (c07.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Hubcap, Drop, Spin | c04_crash (c04.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Metal Wrench, Drop | m04_build (m04.mp3), m04_clank (m04.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Pipe, Drop | c04_crash (c04.mp3), c04_lift (c04.mp3), m04_down (m04.mp3), m04_servo (m04.mp3) |
-| METLImpt-Samsung Galaxy Smartphone, CU_Wrench, Drop, On Concrete | m04_clank (m04.mp3) |
-| METLMisc-Samsung Galaxy Smartphone, CU_Pizza Cutter, Shing | riv_sheath (c03.mp3) |
-| MOTRSrvo-Samsung Galaxy Smartphone, CU_Servo Motor, Desk, Raise | m04_build (m04.mp3), m04_down (m04.mp3), m04_eyes (m04.mp3), m04_lift (m04.mp3), m04_online (m04.mp3), m04_scan (m04.mp3) and 1 more |
-| MUSCChim-Blue Snowball Microphone, CU_Wind Chimes, Small, Tinkling | m_burst (c01.mp3), m_glass (c01.mp3), m_got (c01.mp3), m_reach (c01.mp3), m_rise (c01.mp3), m_share (c01.mp3) |
-| MUSCPerc-Blue Snowball Microphone, CU_Djembe, Hits, Resonant | c04_flick (c04.mp3), mig_thump (c09.mp3) |
-| MUSCPerc-Blue Snowball Microphone, CU_Finger Cymbals, Clang Together, Ding | m_ting (c01.mp3) |
-| MUSCPerc-Blue Snowball Microphone, CU_Hand Cymbals, Crashing Together, Muted | m5snap (m05.mp3) |
-| MUSCPerc-Blue Snowball Microphone, CU_Wood Block, Hits | t_tick (c02.mp3), c08_tock (c08.mp3), reel (c08.mp3), ui (ui.mp3), ui_back (ui.mp3) |
-| MUSCPerc-Samsung Galaxy Smartphone, CU_Bass Drum, Bang, Hit | c06_hide (c06.mp3), pam_guard (c07.mp3), c08_drum (c08.mp3), c08_heart (c08.mp3), mig_thump (c09.mp3), down (core.mp3) and 7 more |
-| MUSCPerc-Samsung Galaxy Smartphone, CU_Drum Bang | m5snap (m05.mp3) |
-| MUSCTnprc-Blue Snowball Microphone, CU_Kalimba, Notes | allin (c08.mp3), bigwin (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3), m04_luck (m04.mp3) |
-| MUSCTnprc-Blue Snowball Microphone, CU_Steel Tongue Drum, Notes, Loud | m_note (c01.mp3), pam_absorb (c07.mp3), pam_guard (c07.mp3), gj_block (m03.mp3), gj_still (m03.mp3), m5end (m05.mp3) |
-| MUSCTnprc-Blue Snowball Microphone, CU_Steel Tongue Drum, Notes, Soft | c04_mind (c04.mp3), m04_heal (m04.mp3), m5calm (m05.mp3) |
-| MUSCTnprc-Blue Snowball Microphone, CU_Triangle Ring | mig_clap (c09.mp3), m1block (m01.mp3) |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Nickel, Drop, Spin 01 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Nickel, Drop, Spin 02 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Penny, Drop, Spin 01 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 01 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 02 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 03 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), coin (c08.mp3), jackpot (c08.mp3), win (c08.mp3) and 2 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 04 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 05 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 07 | coin (c08.mp3) |
-| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 01 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 02 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), coin (c08.mp3), jackpot (c08.mp3), win (c08.mp3) and 2 more |
-| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 03 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 04 | allin (c08.mp3), bigwin (c08.mp3), c08_catch (c08.mp3), jackpot (c08.mp3), win (c08.mp3), m04_casino (m04.mp3) and 1 more |
-| PLASBrk-Blue Snowball Microphone, CU_Styrofoam Tear | riv_slice (c03.mp3), c06_claw (c06.mp3), m2all (m02.mp3), m2rip (m02.mp3) |
-| ROCKCrsh-Samsung Galaxy Smartphone, CU_Small Stones, Kicked, X4 | m_burst (c01.mp3), t_stop (c02.mp3), riv_boom (c03.mp3), c04_crash (c04.mp3), c04_doom (c04.mp3), c04_lift (c04.mp3) and 45 more |
-| SPRTField-Blue Snowball Microphone, CU_Baseball Mitt, Catch Ball | m5catch (m05.mp3) |
-| SWSH-Blue Snowball Microphone, CU_Stick, Small, Swishes, X4 | m_wand (c01.mp3), riv_cut (c03.mp3), c06_feather (c06.mp3), swing (core.mp3), m2claw (m02.mp3), m5whip (m05.mp3) |
-| SWSH-Blue Snowball Microphone, CU_Swishes, Big, Low | m_steal (c01.mp3), riv_ride (c03.mp3), c04_fall (c04.mp3), c04_hurl (c04.mp3), c04_pull (c04.mp3), c04_push (c04.mp3) and 7 more |
-| SWSH-Blue Snowball Microphone, MCU_Swishes, Medium Low | riv_cut (c03.mp3), c06_claw (c06.mp3), pam_dive (c07.mp3), crawler_hit (core.mp3), dodge (core.mp3), swing (core.mp3) and 4 more |
-| SWSH-Samsung Galaxy Smartphone, CU_Rope, Twirling Swishes | swing_m (core.mp3) |
-| SWSH-Samsung Galaxy Smartphone, MCU_Cloth, Swoosh | m_poof (c01.mp3), riv_swap (c03.mp3), mig_swap (c09.mp3), dodge (core.mp3), jump (core.mp3), m5step (m05.mp3) |
-| SWSH-Samsung Galaxy Smartphone, MCU_Low Pitched | swing_h (core.mp3), m5whip (m05.mp3), water_loop (world.mp3) |
-| THUN-Samsung Galaxy Smartphone, CU_Lightning, Strike, Booming Thunder Roll | m_burst (c01.mp3), t_stop (c02.mp3), riv_snipe (c03.mp3), c04_crash (c04.mp3), c06_slam (c06.mp3), pam_clap (c07.mp3) and 11 more |
-| THUN-Samsung Galaxy Smartphone, CU_Loud Boom, Rolls, Slight Crash, Heavy Rain | m_burst (c01.mp3), t_stop (c02.mp3), riv_snipe (c03.mp3), c04_crash (c04.mp3), c06_slam (c06.mp3), pam_clap (c07.mp3) and 11 more |
-| THUN-Samsung Galaxy Smartphone, CU_Thunder, Sharp, Crackle | m_burst (c01.mp3), t_stop (c02.mp3), riv_snipe (c03.mp3), c04_crash (c04.mp3), c06_slam (c06.mp3), pam_clap (c07.mp3) and 11 more |
-| THUN-Samsung Galaxy Smartphone, CU_Thunderclap, Rippling, Booming Rumble | m_burst (c01.mp3), t_stop (c02.mp3), riv_snipe (c03.mp3), c04_crash (c04.mp3), c06_slam (c06.mp3), pam_clap (c07.mp3) and 11 more |
-| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 01 | m04_shot (m04.mp3) |
-| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 02 | m04_mini (m04.mp3) |
-| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 03 | m04_shot (m04.mp3) |
-| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 04 | m04_hush (m04.mp3), m04_rocket (m04.mp3) |
-| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 05 | m04_mini (m04.mp3) |
-| TOOLPowr-Samsung Galaxy Smartphone, CU_Bauer 20V Leaf Blower, Turn On, Run, Off, High Speed | riv_ride (c03.mp3), riv_rocket (c03.mp3), loop_jet (m04.mp3), m04_charge (m04.mp3), m04_lift (m04.mp3) |
-| TOOLPowr-Samsung Galaxy Smartphone, CU_Bauer 20V Leaf Blower, Turn On, Run, Off, Low Speed | m04_jet (m04.mp3) |
-| TOOLPowr-Samsung Galaxy Smartphone, CU_Impact Wrench, Start, Run, Stop, Three Speeds | m04_build (m04.mp3), m04_clank (m04.mp3) |
-| VEHDoor-Samsung Galaxy Smartphone, CU_Glove Compartment, Open, Close | riv_pump (c03.mp3), riv_reload (c03.mp3), riv_ult (c03.mp3) |
-| VOXEfrt-Blue Snowball Microphone, CU_Grunts, Efforts | mig_shout (c09.mp3) |
-| VOXWhsp-Blue Snowball Microphone, MCU_Whispering | void_in (c07.mp3), void_pull (c07.mp3), void_snap (c07.mp3), void_wave (c07.mp3), void_whisper (c07.mp3) |
-| WEAPSwrd-Samsung Galaxy Smartphone_Sword, Hits, Scrapes, Shings | riv_cut (c03.mp3), riv_slice (c03.mp3), riv_ult (c03.mp3), c06_claw (c06.mp3), m2all (m02.mp3), m2back (m02.mp3) and 4 more |
-| WINDDsgn-Blue Snowball Microphone, CU_Gusts, Acme Windmaster | loop_fly (c07.mp3), m5calm (m05.mp3) |
-| WINDDsgn-Blue Snowball Microphone, CU_Heavy, Blowing, Howling, Whistling, Horror | amb_city (amb.mp3), m5drain (m05.mp3) |
-| WOODBrk-Blue Snowball Microphone, CU_Crackles, Snaps | c04_tear (c04.mp3), void_snap (c07.mp3) |
-| WOODBrk-Blue Snowball Microphone, CU_Twig, Small Medium, Breaks | t_snap (c02.mp3), smash (core.mp3) |
-| WOODBrk-Samsung Galaxy Smartphone, CU_Twig, Snap | t_snap (c02.mp3) |
-| WOODFric-Blue Snowball Microphone, CU_Ship, Creaking, Sound Design | void_pull (c07.mp3), m5sky (m05.mp3), far_metal (world.mp3) |
-| WOODFric-Samsung Galaxy Smartphone, CU_Board Scrape On Concrete | c04_tear (c04.mp3), giant_death (core.mp3), giant_groan (core.mp3), giant_stone (core.mp3), giant_wind (core.mp3) |
-| WOODImpt-Samsung Galaxy Smartphone, CU_Board Hits | hit_dummy (core.mp3) |
+| AIRMisc-Samsung Galaxy Smartphone_Ventillation Whistling, Wind Element | amb.mp3: amb_city |
+| ANMLRept-Blue Snowball Microphone_Snake Strike | core.mp3: crawler_wind |
+| BELLLrg-Samsung Galaxy Smartphone, CU_Cool Spring Baptist Church, Ringing, Pulley Squeaks | c04.mp3: c04_bell |
+| BELLMisc-Blue Snowball Microphone, CU_Meditation Chime, Ring | bossa.mp3: boss_take; bossb.mp3: boss_cage, boss_cage_break, boss_cage_hit, boss_fib_free, boss_megi_open; bossc.mp3: boss_revive, boss_revive_show, boss_slash, boss_split, boss_stagger, boss_sword_draw, boss_up, boss_victory, boss_weak; c01.mp3: m_back, m_burst, m_got, m_hit, m_note, m_poof, m_share, m_steal, m_ting, m_wand; c02.mp3: t_fast; c03.mp3: c03_born, riv_full; c06.mp3: c06_fire, c06_nova, c06_shift; c07.mp3: c07_dawn, c07_halo, pam_clap, pam_fly, pam_gather, pam_guard, pam_land, pam_light, pam_meteor, pam_punch; c08.mp3: bigwin, c08_stop, win; c09.mp3: mig_clap; core.mp3: revive; fight.mp3: fight_perfect; m01.mp3: m1block, m1echo, m1end, m1ready; m03.mp3: gj_still; m04.mp3: m04_online; m05.mp3: m5catch, m5lock, m5space; ui.mp3: ready |
+| BELLMisc-Samsung Galaxy Smartphone, CU_Bicycle, Ring | c08.mp3: jackpot |
+| BELLMisc-Samsung Galaxy Smartphone, CU_Ship, Ringing | c04.mp3: c04_bell |
+| CERMBrk-Samsung Galaxy Smartphone, CU_Mug, Ceramic, Small, Break | bossa.mp3: boss_take; bossb.mp3: boss_cage_break, boss_final_die, boss_megi_open; bossc.mp3: boss_stagger; bossu.mp3: boss_chalk_hit; c01.mp3: m_burst, m_glass, m_over; c03.mp3: c03_strike; c04.mp3: c04_crash; core.mp3: smash; fight.mp3: fight_guard_break; m05.mp3: m5glass; world.mp3: far_glass |
+| CERMImpt-Samsung Galaxy Smartphone, CU_Brick, Drop | bossa.mp3: boss_doom, boss_phase, boss_rage, boss_totsa_step; bossb.mp3: boss_final_scream, boss_mithat_ground, boss_shadow, boss_shout, boss_slam_big, boss_trio_fall; bossc.mp3: boss_gate, boss_heaven, boss_last, boss_slam, boss_slash, boss_up; c01.mp3: m_burst; c02.mp3: t_stop; c03.mp3: c03_after, c03_strike, riv_boom; c04.mp3: c04_crash, c04_doom, c04_lift, c04_push, c04_quake, c04_rock, c04_tear; c06.mp3: c06_nova, c06_slam; c07.mp3: c07_drag, c07_end, pam_clap, pam_fly, pam_land, pam_light, pam_meteor, void_in, void_pull, void_snap; c08.mp3: allin, jackpot; c09.mp3: c09_after, c09_answer, c09_street, mig_big, mig_ground; core.mp3: boom, crawler_death, crawler_hit, crawler_wind, down, giant_death, giant_step, giant_stone, giant_wind, hit_stone, land_hard, slam, smash; fight.mp3: fight_downslam, fight_wall; m01.mp3: m1end; m02.mp3: m2all, m2warp; m03.mp3: gj_push, gj_sky; m04.mp3: m04_mega; m05.mp3: m5bite, m5boom, m5break, m5foot, m5ten; m05x.mp3: m05_after, m05_boom, m05_climb, m05_cone, m05_tear; world.mp3: far_boom, far_fall |
+| CLOCKChim-Samsung Galaxy Smartphone, CU_Grandfather Clock Chimes, Strikes 12 O' Clock | c02.mp3: t_back, t_chime, t_slow, t_stop |
+| CLOCKMech-Blue Snowball Microphone_Stopwatch, Wind, Start, Tick, Stop | c02.mp3: t_wind |
+| CLOCKMech-Samsung Galaxy Smartphone, CU_Grandfather Clock Winding | c02.mp3: t_wind |
+| CLOCKMech-Samsung Galaxy Smartphone, CU_Metal Kitchen Cooking Timer, Ringing | bossb.mp3: boss_bell; c08.mp3: jackpot |
+| CLOCKMech-Samsung Galaxy Smartphone, CU_Metal Kitchen Cooking Timer, Ticking | c02.mp3: t_tick |
+| CLOCKTick-Blue Snowball Microphone, CU_Large, Alarm, Looped | c02.mp3: t_back, t_chime, t_echo, t_fast, t_hit, t_slow, t_snap, t_stop, t_tick, t_tock |
+| CLOTHFlp-Blue Snowball Microphone, CU_Flag, Large, Flapping | bossb.mp3: boss_charge, boss_final_die, boss_kneel, boss_paper, boss_paper_burst; bossc.mp3: boss_cloth, boss_hood, boss_up; c03.mp3: c03_after, c03_open; c06.mp3: c06_back, c06_feather, c06_wing; c07.mp3: c07_dawn, c07_halo; c09.mp3: c09_after, c09_curtain, c09_held, c09_wind; core.mp3: cloth; fight.mp3: fight_dash; m05x.mp3: m05_after |
+| CLOTHImpt-Blue Snowball Microphone, CU_Glove Slap | core.mp3: hurt |
+| CLOTHImpt-Samsung Galaxy Smartphone, CU_Swish, Impact, Fight | core.mp3: punch |
+| COMStatic-Blue Snowball Microphone, CU_AM Radio, Buzzing, Nickelodeon Time Blaster | m04.mp3: m04_radio, m04_scan |
+| DSGNTonl-Blue Snowball Microphone_Straw Presence, Looped | c04.mp3: c04_hold |
+| DSGNWhsh-Blue Snowball Microphone, CU_Straw Whooshes, Multiple Takes | bossa.mp3: boss_take; bossb.mp3: boss_ayman_dash, boss_ayman_feint; bossu.mp3: boss_chalk_throw; c01.mp3: m_back, m_note, m_reach; c03.mp3: c03_bullet; c04.mp3: c04_flick, c04_grip; c06.mp3: c06_back, c06_shift; c09.mp3: mig_swap; core.mp3: hurt, revive; m01.mp3: m1whip; m02.mp3: m2slit; m05.mp3: m5step; ui.mp3: ready |
+| ELECArc-Samsung Galaxy Smartphone, CU_Tesla Coil, Sparking, Bursts | bossa.mp3: boss_bolt, boss_bolt_warn, boss_claw_hit, boss_claw_wind, boss_doom_wind, boss_totsa_step; bossc.mp3: boss_slam; c01.mp3: m_over; m02.mp3: m2skip; m03.mp3: gj_block, gj_draw, gj_flick, gj_push, gj_rise, gj_sky, gj_zap; m04.mp3: m04_charge, m04_down, m04_eyes, m04_hum, m04_hush, m04_mega, m04_roar, m04_shot; m05.mp3: m5crackle |
+| ELECBuzz-Samsung Galaxy Smartphone, CU_Ballast, Hum | m04.mp3: m04_hum |
+| FEETHmn-Blue Snowball Microphone_Footsteps, On Wood, Simulated | core.mp3: step_wood |
+| FEETHmn-Samsung Galaxy Smartphone, CU_Cold Puddle, Splashes | core.mp3: step_water |
+| FEETHmn-Samsung Galaxy Smartphone, CU_Footsteps, Snow, Crunchy | core.mp3: hit_dummy |
+| FEETHmn-Samsung Galaxy Smartphone, MCU_Footsteps On Concrete | core.mp3: step, step_metal, step_stone, step_wood |
+| FEETHmn-Samsung Galaxy Smartphone, MCU_Running, Rocky Road | core.mp3: jump, land, step_rubble |
+| FEETHmn-Samsung Galaxy Smartphone_Walking Upstairs, Reverberant Hallway, Looped | core.mp3: step, step_stone |
+| FGHTBf-Samsung Galaxy Smartphone, CU_Bodyfall, On Grass | c06.mp3: c06_slam; core.mp3: down |
+| FGHTImpt-Blue Snowball Microphone, CU_Smacks | bossb.mp3: boss_ayman_hit, boss_charge, boss_fib_free, boss_ruler_tap, boss_slips_land; bossu.mp3: boss_final_step, boss_ruler_hit; c01.mp3: m_hit; c02.mp3: t_hit; core.mp3: heavy, punch, punch_m; fight.mp3: fight_finisher, fight_launch; m01.mp3: m1echo, m1hit; m02.mp3: m2skip; m03.mp3: gj_snap; m05.mp3: m5ten |
+| FGHTImpt-Samsung Galaxy Smartphone, CU_Boxing Glove Hits | bossa.mp3: boss_claw_hit, boss_read; bossb.mp3: boss_ayman_hit, boss_cage_hit, boss_megi_bash, boss_mithat_hit; bossc.mp3: boss_last; c01.mp3: m_glass, m_hit, m_poof; c02.mp3: t_echo, t_hit; c03.mp3: riv_slice; c04.mp3: c04_grip; c06.mp3: c06_hide; c07.mp3: pam_absorb, pam_punch; c08.mp3: c08_stop; c09.mp3: c09_street, mig_block, mig_punch, mig_swap; core.mp3: block, heavy, hurt, punch, punch_m; fight.mp3: fight_carry, fight_downslam, fight_finisher, fight_launch, fight_wall; m01.mp3: m1block, m1echo, m1end, m1hit; m02.mp3: m2rip, m2warp; m03.mp3: gj_block; m05.mp3: m5back, m5rise, m5snap; m05x.mp3: m05_boom, m05_climb |
+| FIREBurn-Samsung Galaxy Smartphone, CU_Campfire Crackling | amb.mp3: amb_city; world.mp3: fire_loop |
+| FOLYFeet-Samsung Galaxy Smartphone, MCU_Skids, Rocky Road | core.mp3: dodge |
+| FRWKRec-Samsung Galaxy Smartphone, CU_Fireworks, Sizzle, Crackle, Whistle | c03.mp3: riv_rocket; m04.mp3: m04_rocket |
+| FRWKRec-Samsung Galaxy Smartphone, CU_Snappers Snapping | m03.mp3: gj_flick, gj_snap; m05.mp3: m5crackle; m05x.mp3: m05_crack |
+| FRWKRec-Samsung Galaxy Smartphone, CU_Sparkler Sparkling, Fuse Burning, Looped | m04.mp3: m04_burn |
+| GAMECas-Blue Snowball Microphone, CU_Slot Machine, Antique, Barrels Spinning, X3 | c08.mp3: c08_stop, win |
+| GAMECas-Blue Snowball Microphone, CU_Slot Machine, Antique, Lever Pulls | c08.mp3: c08_clunk, c08_drum |
+| GAMECas-Samsung Galaxy Smartphone, CU_Spin To Win Wheel | c08.mp3: c08_tock, reel, tick; m04.mp3: m04_casino |
+| GOREBone-Blue Snowball Microphone, MCU_Breaking Bones, Simulated Using Celery Sticks | bossa.mp3: boss_claw_hit; bossb.mp3: boss_mithat_hit; c07.mp3: c07_clench, c07_end, c07_flick, void_snap; c09.mp3: mig_punch; core.mp3: heavy, punch_m; fight.mp3: fight_finisher, fight_guard_break; m01.mp3: m1hit; m02.mp3: m2rip; m05x.mp3: m05_fist |
+| HMNSkin-Blue Snowball Microphone, CU_Applause, Single Person, Clapping | c09.mp3: mig_clap |
+| HMNSkin-Blue Snowball Microphone, CU_Claps, Slaps, Multiple | bossu.mp3: boss_ruler_hit; c07.mp3: pam_clap; c08.mp3: c08_catch; c09.mp3: c09_answer, mig_big, mig_block, mig_clap; music: mu_hero, mu_intro, mu_totsa, mu_trio, mu_villains, mu_waltz |
+| ICEBrk-Samsung Galaxy Smartphone, CU_Breaking, X2 | bossb.mp3: boss_cage_break, boss_megi_open; bossc.mp3: boss_stagger; c01.mp3: m_glass; c03.mp3: c03_strike; m05.mp3: m5bite, m5break, m5crackle, m5glass; m05x.mp3: m05_cone, m05_crack |
+| MECHLock-Samsung Galaxy Smartphone, CU_Combination Lock, Locking | bossa.mp3: boss_take; bossb.mp3: boss_cage, boss_lock; c03.mp3: c03_held, riv_scope, riv_sheath, riv_ult; c08.mp3: c08_clunk, reel; m04.mp3: m04_no; ui.mp3: ui_hover |
+| MECHLock-Samsung Galaxy Smartphone, CU_Combination Lock, Unlocking | c03.mp3: c03_born, riv_full, riv_reload, riv_swap; m04.mp3: m04_lock; m05.mp3: m5lock; ui.mp3: ui_choose |
+| MECHLvr-Samsung Galaxy Smartphone, CU_Arcade Game, Lever | c03.mp3: riv_pump, riv_swap, riv_ult; m04.mp3: m04_servo |
+| MECHRtch-Blue Snowball Microphone_Winch, Wind Up, Squeaky, Mechanical | m04.mp3: m04_build |
+| METLFric-Samsung Galaxy Smartphone, CU_Metal, Screech, Loud, Annoying | bossc.mp3: boss_gate; c04.mp3: c04_doom, c04_hurl, c04_lift, c04_tear |
+| METLImpt-Blue Snowball Microphone_Metal, Clang 02 | bossa.mp3: boss_phase; bossb.mp3: boss_cage, boss_lock, boss_shadow, boss_slam_big; bossc.mp3: boss_card, boss_gate; c03.mp3: c03_strike; c07.mp3: c07_end, void_in; c08.mp3: allin; m04.mp3: m04_casino, m04_mega; m05.mp3: m5dies, m5end; m05x.mp3: m05_climb, m05_tear; ui.mp3: ui_start |
+| METLImpt-Blue Snowball Microphone_Metal, Clang 03 | bossb.mp3: boss_cage, boss_lock, boss_megi_guard, boss_megi_open; c04.mp3: c04_crash; c07.mp3: c07_spread; c08.mp3: jackpot; m02.mp3: m2warp; m05.mp3: m5bite, m5boom, m5drain; m05x.mp3: m05_cone; world.mp3: far_metal |
+| METLImpt-Blue Snowball Microphone_Metal, Clang 04 | bossb.mp3: boss_cage, boss_cage_hit, boss_lock; core.mp3: block; fight.mp3: fight_guard_break; m04.mp3: m04_big; m05.mp3: m5ten |
+| METLImpt-Blue Snowball Microphone_Metal, Clang 05 | bossb.mp3: boss_megi_bash; c03.mp3: c03_strike; core.mp3: block |
+| METLImpt-Blue Snowball Microphone_Metal, Clang, Dull, Quiet | core.mp3: block; m04.mp3: m04_down |
+| METLImpt-Blue Snowball Microphone_Metal, Clang, Small, Thin, Brassy, Asian Gong Ring | c08.mp3: bigwin; m01.mp3: m1block; m04.mp3: m04_luck; ui.mp3: ui_choose |
+| METLImpt-Blue Snowball Microphone_Metal, Clang, Thin 01 | bossb.mp3: boss_cage_break; c03.mp3: c03_born; c04.mp3: c04_crash; fight.mp3: fight_perfect; music: mu_trio |
+| METLImpt-Blue Snowball Microphone_Metal, Clank, Thin | c04.mp3: c04_crash; core.mp3: smash |
+| METLImpt-Blue Snowball Microphone_Metal, Ping, Thin | bossb.mp3: boss_detention; bossc.mp3: boss_slash, boss_sword_draw; bossu.mp3: boss_cage_warn; c03.mp3: c03_born, riv_sheath; fight.mp3: fight_perfect |
+| METLImpt-Samsung Galaxy Smartphone, CU_Air Conditioner Hit | core.mp3: step_metal |
+| METLImpt-Samsung Galaxy Smartphone, CU_Back Porch Railing Hit 01 | core.mp3: step_metal |
+| METLImpt-Samsung Galaxy Smartphone, CU_Back Porch Railing Hit 02 | core.mp3: step_metal |
+| METLImpt-Samsung Galaxy Smartphone, CU_Bang | core.mp3: smash |
+| METLImpt-Samsung Galaxy Smartphone, CU_Big Metal Pail, Clanks | c08.mp3: c08_clunk, dud |
+| METLImpt-Samsung Galaxy Smartphone, CU_Giant Tub | bossb.mp3: boss_cage; c04.mp3: c04_crash, c04_doom; c07.mp3: c07_drag, void_pull |
+| METLImpt-Samsung Galaxy Smartphone, CU_Hubcap, Drop, Spin | c04.mp3: c04_crash |
+| METLImpt-Samsung Galaxy Smartphone, CU_Metal Wrench, Drop | m04.mp3: m04_build, m04_clank |
+| METLImpt-Samsung Galaxy Smartphone, CU_Pipe, Drop | c04.mp3: c04_crash, c04_lift; m04.mp3: m04_down, m04_servo |
+| METLImpt-Samsung Galaxy Smartphone, CU_Wrench, Drop, On Concrete | m04.mp3: m04_clank |
+| METLMisc-Samsung Galaxy Smartphone, CU_Pizza Cutter, Shing | c03.mp3: riv_sheath |
+| MOTRSrvo-Samsung Galaxy Smartphone, CU_Servo Motor, Desk, Raise | m04.mp3: m04_build, m04_down, m04_eyes, m04_lift, m04_online, m04_scan, m04_servo |
+| MUSCChim-Blue Snowball Microphone, CU_Wind Chimes, Small, Tinkling | bossc.mp3: boss_revive_show; bossu.mp3: boss_heaven_after; c01.mp3: m_burst, m_glass, m_got, m_reach, m_rise, m_share |
+| MUSCPerc-Blue Snowball Microphone, CU_Djembe, Hits, Resonant | c04.mp3: c04_flick; c09.mp3: c09_curtain, mig_thump; music: mu_heaven, mu_hero, mu_hope, mu_intro, mu_slain, mu_summon, mu_totsa, mu_trio, mu_villains, mu_waltz, mu_win |
+| MUSCPerc-Blue Snowball Microphone, CU_Finger Cymbals, Clang Together, Ding | c01.mp3: m_ting |
+| MUSCPerc-Blue Snowball Microphone, CU_Hand Cymbals, Crashing Together, Muted | c09.mp3: c09_street; m05.mp3: m5snap |
+| MUSCPerc-Blue Snowball Microphone, CU_Wood Block, Hits | bossb.mp3: boss_detention, boss_kneel, boss_ruler_tap, boss_slips_land; bossu.mp3: boss_chalk, boss_chalk_hit, boss_chalk_throw, boss_final_step, boss_ruler_hit; c02.mp3: t_tick; c08.mp3: c08_tock, reel; ui.mp3: ui, ui_back; music: mu_totsa, mu_trio |
+| MUSCPerc-Samsung Galaxy Smartphone, CU_Bass Drum, Bang, Hit | bossa.mp3: boss_totsa_step; bossb.mp3: boss_kneel, boss_trio_fall; bossc.mp3: boss_card, boss_lose, boss_revive, boss_split, boss_up, boss_victory, boss_weak; c03.mp3: c03_held, c03_open; c06.mp3: c06_hide; c07.mp3: c07_held, pam_guard; c08.mp3: c08_drum, c08_heart; c09.mp3: c09_answer, c09_curtain, mig_thump; core.mp3: down, giant_step, land, land_hard; m05.mp3: m5heart; m05x.mp3: m05_nothing; ui.mp3: heartbeat, ui_pause, ui_resume; music: mu_back, mu_heaven, mu_hero, mu_hope, mu_intro, mu_slain, mu_summon, mu_totsa, mu_trio, mu_villains, mu_waltz, mu_win |
+| MUSCPerc-Samsung Galaxy Smartphone, CU_Drum Bang | m05.mp3: m5snap |
+| MUSCTnprc-Blue Snowball Microphone, CU_Kalimba, Notes | c08.mp3: allin, bigwin, jackpot, win; m04.mp3: m04_casino, m04_luck |
+| MUSCTnprc-Blue Snowball Microphone, CU_Steel Tongue Drum, Notes, Loud | bossb.mp3: boss_fib_hit, boss_megi_guard; c01.mp3: m_note; c07.mp3: pam_absorb, pam_guard; m03.mp3: gj_block, gj_still; m05.mp3: m5end |
+| MUSCTnprc-Blue Snowball Microphone, CU_Steel Tongue Drum, Notes, Soft | c04.mp3: c04_mind; m04.mp3: m04_heal; m05.mp3: m5calm |
+| MUSCTnprc-Blue Snowball Microphone, CU_Triangle Ring | c09.mp3: c09_answer, mig_clap; m01.mp3: m1block |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Nickel, Drop, Spin 01 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Nickel, Drop, Spin 02 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Penny, Drop, Spin 01 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 01 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 02 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 03 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, coin, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 04 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 05 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone, CU_Quarter, Drop, Spin 07 | c08.mp3: coin |
+| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 01 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 02 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, coin, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 03 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| OBJCoin-Samsung Galaxy Smartphone_Dime, Drop, Spin 04 | bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_volley; c08.mp3: allin, bigwin, c08_catch, jackpot, win; m04.mp3: m04_casino, m04_luck; m05x.mp3: m05_boom |
+| PLASBrk-Blue Snowball Microphone, CU_Styrofoam Tear | bossa.mp3: boss_claw, boss_claw_hit, boss_totsa_hurt; bossb.mp3: boss_final_die, boss_final_scream, boss_slips_land; bossc.mp3: boss_slash; bossu.mp3: boss_final_hurt; c03.mp3: riv_slice; c06.mp3: c06_claw; m02.mp3: m2all, m2rip |
+| ROCKCrsh-Samsung Galaxy Smartphone, CU_Small Stones, Kicked, X4 | bossa.mp3: boss_doom, boss_phase, boss_rage, boss_totsa_step; bossb.mp3: boss_final_scream, boss_mithat_ground, boss_shadow, boss_shout, boss_slam_big, boss_trio_fall; bossc.mp3: boss_gate, boss_heaven, boss_last, boss_slam, boss_slash, boss_up; c01.mp3: m_burst; c02.mp3: t_stop; c03.mp3: c03_after, c03_strike, riv_boom; c04.mp3: c04_crash, c04_doom, c04_lift, c04_push, c04_quake, c04_rock, c04_tear; c06.mp3: c06_nova, c06_slam; c07.mp3: c07_drag, c07_end, pam_clap, pam_fly, pam_land, pam_light, pam_meteor, void_in, void_pull, void_snap; c08.mp3: allin, jackpot; c09.mp3: c09_after, c09_answer, c09_street, mig_big, mig_ground; core.mp3: boom, crawler_death, crawler_step, down, giant_death, giant_step, giant_stone, giant_wind, hit_stone, land, land_hard, slam, smash, step_rubble; fight.mp3: fight_downslam, fight_wall; m01.mp3: m1end; m02.mp3: m2all, m2warp; m03.mp3: gj_push, gj_sky; m04.mp3: m04_mega; m05.mp3: m5bite, m5boom, m5break, m5foot, m5ten; m05x.mp3: m05_after, m05_boom, m05_climb, m05_cone, m05_tear; world.mp3: far_boom, far_fall |
+| SPRTField-Blue Snowball Microphone, CU_Baseball Mitt, Catch Ball | m05.mp3: m5catch |
+| SWSH-Blue Snowball Microphone, CU_Stick, Small, Swishes, X4 | bossb.mp3: boss_ruler, boss_ruler_wind, boss_swing_big; c01.mp3: m_wand; c03.mp3: riv_cut; c06.mp3: c06_feather; core.mp3: swing; m02.mp3: m2claw; m05.mp3: m5whip |
+| SWSH-Blue Snowball Microphone, CU_Swishes, Big, Low | bossa.mp3: boss_claw; bossb.mp3: boss_swing_big; bossc.mp3: boss_slash; c01.mp3: m_steal; c03.mp3: riv_ride; c04.mp3: c04_fall, c04_hurl, c04_pull, c04_push; c06.mp3: c06_fire, c06_wing; c07.mp3: c07_dawn, pam_fly, void_wave; core.mp3: giant_swing, swing_h; fight.mp3: fight_downslam; ui.mp3: ui_start |
+| SWSH-Blue Snowball Microphone, MCU_Swishes, Medium Low | bossb.mp3: boss_ruler; c03.mp3: riv_cut; c06.mp3: c06_claw; c07.mp3: pam_dive; core.mp3: crawler_hit, dodge, swing, swing_m; fight.mp3: fight_carry, fight_dash, fight_launch; m01.mp3: m1whip; m02.mp3: m2claw, m2skip |
+| SWSH-Samsung Galaxy Smartphone, CU_Rope, Twirling Swishes | core.mp3: swing_m |
+| SWSH-Samsung Galaxy Smartphone, MCU_Cloth, Swoosh | bossb.mp3: boss_charge, boss_kneel, boss_paper_burst; bossc.mp3: boss_cloth, boss_hood, boss_up; c01.mp3: m_poof; c03.mp3: c03_after, c03_open, riv_swap; c07.mp3: c07_dawn, c07_halo; c09.mp3: c09_after, c09_curtain, c09_held, c09_wind, mig_swap; core.mp3: dodge, jump; fight.mp3: fight_dash; m05.mp3: m5step; m05x.mp3: m05_after |
+| SWSH-Samsung Galaxy Smartphone, MCU_Low Pitched | core.mp3: swing_h; m05.mp3: m5whip; world.mp3: water_loop |
+| THUN-Samsung Galaxy Smartphone, CU_Lightning, Strike, Booming Thunder Roll | bossa.mp3: boss_bolt, boss_doom, boss_phase, boss_rage, boss_slam_wind; bossb.mp3: boss_final_scream, boss_mithat_ground, boss_shadow, boss_shout, boss_slam_big; bossc.mp3: boss_gate, boss_heaven, boss_last, boss_slam, boss_slash; c01.mp3: m_burst; c02.mp3: t_stop; c03.mp3: c03_shot, c03_strike, riv_boom, riv_snipe; c04.mp3: c04_crash, c04_doom, c04_push, c04_tear; c06.mp3: c06_nova, c06_slam; c07.mp3: c07_drag, c07_end, pam_clap, pam_fly, pam_land, pam_light, pam_meteor, void_in, void_snap; c08.mp3: allin, jackpot; c09.mp3: c09_answer, c09_street, c09_wind, mig_big, mig_ground; core.mp3: boom, giant_death, slam; m01.mp3: m1end; m02.mp3: m2all, m2warp; m03.mp3: gj_push, gj_sky, gj_zap; m04.mp3: m04_mega; m05.mp3: m5back, m5bite, m5boom, m5break, m5foot, m5in, m5rise, m5sky, m5ten; m05x.mp3: m05_boom, m05_climb, m05_cone, m05_return, m05_tear; ui.mp3: ui_start; world.mp3: far_boom |
+| THUN-Samsung Galaxy Smartphone, CU_Loud Boom, Rolls, Slight Crash, Heavy Rain | bossa.mp3: boss_bolt, boss_doom, boss_phase, boss_rage, boss_slam_wind; bossb.mp3: boss_final_scream, boss_mithat_ground, boss_shadow, boss_shout, boss_slam_big; bossc.mp3: boss_gate, boss_heaven, boss_last, boss_slam, boss_slash; c01.mp3: m_burst; c02.mp3: t_stop; c03.mp3: c03_shot, c03_strike, riv_boom, riv_snipe; c04.mp3: c04_crash, c04_doom, c04_push, c04_tear; c06.mp3: c06_nova, c06_slam; c07.mp3: c07_drag, c07_end, pam_clap, pam_fly, pam_land, pam_light, pam_meteor, void_in, void_snap; c08.mp3: allin, jackpot; c09.mp3: c09_answer, c09_street, c09_wind, mig_big, mig_ground; core.mp3: boom, giant_death, slam; m01.mp3: m1end; m02.mp3: m2all, m2warp; m03.mp3: gj_push, gj_sky, gj_zap; m04.mp3: m04_mega; m05.mp3: m5back, m5bite, m5boom, m5break, m5foot, m5in, m5rise, m5sky, m5ten; m05x.mp3: m05_boom, m05_climb, m05_cone, m05_return, m05_tear; ui.mp3: ui_start; world.mp3: far_boom |
+| THUN-Samsung Galaxy Smartphone, CU_Thunder, Sharp, Crackle | bossa.mp3: boss_bolt, boss_doom, boss_phase, boss_rage, boss_slam_wind; bossb.mp3: boss_final_scream, boss_mithat_ground, boss_shadow, boss_shout, boss_slam_big; bossc.mp3: boss_gate, boss_heaven, boss_last, boss_slam, boss_slash; c01.mp3: m_burst; c02.mp3: t_stop; c03.mp3: c03_shot, c03_strike, riv_boom, riv_snipe; c04.mp3: c04_crash, c04_doom, c04_push, c04_tear; c06.mp3: c06_nova, c06_slam; c07.mp3: c07_drag, c07_end, pam_clap, pam_fly, pam_land, pam_light, pam_meteor, void_in, void_snap; c08.mp3: allin, jackpot; c09.mp3: c09_answer, c09_street, c09_wind, mig_big, mig_ground; core.mp3: boom, giant_death, slam; m01.mp3: m1end; m02.mp3: m2all, m2warp; m03.mp3: gj_push, gj_sky, gj_zap; m04.mp3: m04_mega; m05.mp3: m5back, m5bite, m5boom, m5break, m5foot, m5in, m5rise, m5sky, m5ten; m05x.mp3: m05_boom, m05_climb, m05_cone, m05_return, m05_tear; ui.mp3: ui_start; world.mp3: far_boom |
+| THUN-Samsung Galaxy Smartphone, CU_Thunderclap, Rippling, Booming Rumble | bossa.mp3: boss_bolt, boss_doom, boss_phase, boss_rage, boss_slam_wind; bossb.mp3: boss_final_scream, boss_mithat_ground, boss_shadow, boss_shout, boss_slam_big; bossc.mp3: boss_gate, boss_heaven, boss_last, boss_slam, boss_slash; c01.mp3: m_burst; c02.mp3: t_stop; c03.mp3: c03_shot, c03_strike, riv_boom, riv_snipe; c04.mp3: c04_crash, c04_doom, c04_push, c04_tear; c06.mp3: c06_nova, c06_slam; c07.mp3: c07_drag, c07_end, pam_clap, pam_fly, pam_land, pam_light, pam_meteor, void_in, void_snap; c08.mp3: allin, jackpot; c09.mp3: c09_answer, c09_street, c09_wind, mig_big, mig_ground; core.mp3: boom, giant_death, slam; m01.mp3: m1end; m02.mp3: m2all, m2warp; m03.mp3: gj_push, gj_sky, gj_zap; m04.mp3: m04_mega; m05.mp3: m5back, m5bite, m5boom, m5break, m5foot, m5in, m5rise, m5sky, m5ten; m05x.mp3: m05_boom, m05_climb, m05_cone, m05_return, m05_tear; ui.mp3: ui_start; world.mp3: far_boom |
+| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 01 | m04.mp3: m04_shot |
+| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 02 | m04.mp3: m04_mini |
+| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 03 | m04.mp3: m04_shot |
+| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 04 | m04.mp3: m04_hush, m04_rocket |
+| TOOLPneu-Samsung Galaxy Smartphone_Nail Gun, Burst 05 | m04.mp3: m04_mini |
+| TOOLPowr-Samsung Galaxy Smartphone, CU_Bauer 20V Leaf Blower, Turn On, Run, Off, High Speed | c03.mp3: riv_ride, riv_rocket; m04.mp3: loop_jet, m04_charge, m04_lift |
+| TOOLPowr-Samsung Galaxy Smartphone, CU_Bauer 20V Leaf Blower, Turn On, Run, Off, Low Speed | m04.mp3: m04_jet |
+| TOOLPowr-Samsung Galaxy Smartphone, CU_Impact Wrench, Start, Run, Stop, Three Speeds | m04.mp3: m04_build, m04_clank |
+| VEHDoor-Samsung Galaxy Smartphone, CU_Glove Compartment, Open, Close | c03.mp3: c03_born, riv_pump, riv_reload, riv_ult |
+| VOXEfrt-Blue Snowball Microphone, CU_Grunts, Efforts | c09.mp3: mig_shout |
+| VOXWhsp-Blue Snowball Microphone, MCU_Whispering | bossa.mp3: boss_face, boss_gaze, boss_take; bossb.mp3: boss_fib_hit; bossc.mp3: boss_gate; c07.mp3: c07_end, c07_flick, c07_held, c07_spread, c07_still, void_in, void_pull, void_snap, void_wave, void_whisper |
+| WEAPSwrd-Samsung Galaxy Smartphone_Sword, Hits, Scrapes, Shings | bossa.mp3: boss_claw, boss_claw_wind; bossb.mp3: boss_ruler, boss_swing_big; bossc.mp3: boss_slash, boss_sword_draw; c03.mp3: c03_born, c03_open, riv_cut, riv_slice, riv_ult; c06.mp3: c06_claw; m02.mp3: m2all, m2back, m2claw, m2rip, m2slit; m05.mp3: m5slit |
+| WINDDsgn-Blue Snowball Microphone, CU_Gusts, Acme Windmaster | c07.mp3: loop_fly; m05.mp3: m5calm |
+| WINDDsgn-Blue Snowball Microphone, CU_Heavy, Blowing, Howling, Whistling, Horror | amb.mp3: amb_city; bossb.mp3: boss_paper; bossc.mp3: boss_storm, boss_wind; m05.mp3: m5drain; m05x.mp3: m05_boom |
+| WOODBrk-Blue Snowball Microphone, CU_Crackles, Snaps | c04.mp3: c04_tear; c07.mp3: c07_end, void_snap |
+| WOODBrk-Blue Snowball Microphone, CU_Twig, Small Medium, Breaks | c02.mp3: t_snap; core.mp3: smash |
+| WOODBrk-Samsung Galaxy Smartphone, CU_Twig, Snap | c02.mp3: t_snap |
+| WOODFric-Blue Snowball Microphone, CU_Ship, Creaking, Sound Design | bossc.mp3: boss_gate; c07.mp3: c07_clench, c07_drag, void_pull; m05.mp3: m5sky; m05x.mp3: m05_fist; world.mp3: far_metal |
+| WOODFric-Samsung Galaxy Smartphone, CU_Board Scrape On Concrete | bossb.mp3: boss_mithat_wind; c04.mp3: c04_tear; core.mp3: giant_death, giant_groan, giant_stone, giant_wind |
+| WOODImpt-Samsung Galaxy Smartphone, CU_Board Hits | core.mp3: hit_dummy |
+| BELLLrg-Samsung Galaxy Smartphone, CU_Rope Hung Bell, Ringing | music: mu_heaven, mu_hero, mu_intro, mu_slain, mu_summon, mu_totsa, mu_waltz, mu_win |
+| CLOCKMech-Blue Snowball Microphone_Alarm, Ringing, No Bell, Mechanism | bossb.mp3: boss_bell |
+| CLOCKTick-Samsung Galaxy Smartphone, CU_Grandfather Clock, Looped | bossb.mp3: boss_tick; music: mu_back, mu_summon, mu_waltz |
+| CREAAvian-Blue Snowball Microphone, CU_Harpy, Cries | bossa.mp3: boss_claw_wind, boss_doom, boss_doom_wind, boss_face, boss_phase, boss_rage, boss_read, boss_slam_wind, boss_take, boss_totsa_die, boss_totsa_growl, boss_totsa_hurt, boss_totsa_laugh, boss_totsa_roar; bossb.mp3: boss_final_scream; bossc.mp3: boss_split, boss_stagger; bossu.mp3: boss_totsa_breath |
+| CREAEthr-Blue Snowball Microphone, CU_Ghost, Scary, Moan, Horror | bossa.mp3: boss_claw_wind, boss_doom, boss_doom_wind, boss_face, boss_phase, boss_rage, boss_read, boss_slam_wind, boss_take, boss_totsa_die, boss_totsa_growl, boss_totsa_hurt, boss_totsa_laugh, boss_totsa_roar; bossb.mp3: boss_final_scream; bossc.mp3: boss_split, boss_stagger; bossu.mp3: boss_totsa_breath |
+| FIREGas-Samsung Galaxy Smartphone_Stove, Burn, Looped | bossb.mp3: boss_ayman_dash, boss_flame_on, boss_mithat_ground, boss_mithat_hit, boss_mithat_wind, boss_trio_fall; bossu.mp3: boss_flame |
+| GOREBlood-Blue Snowball Microphone, MCU_Vampire, Suck | bossa.mp3: boss_eyes |
+| HMNBrth-Blue Snowball Microphone, MCU_Thru Respirator | bossu.mp3: boss_totsa_breath |
+| HMNBrth-Blue Snowball Microphone_Breathing, Deep, Inhale, Exhale | bossb.mp3: boss_fib_free, boss_shout_wind; bossc.mp3: boss_breath; bossu.mp3: boss_heaven_after; c03.mp3: c03_after, c03_held, c03_open; c07.mp3: c07_dawn, c07_held; c09.mp3: c09_after, c09_held, c09_wind; m05x.mp3: m05_after, m05_fist |
+| MECHRtch-Blue Snowball Microphone, CU_Wrench | bossb.mp3: boss_lock; bossu.mp3: boss_cage_warn |
+| METLImpt-Blue Snowball Microphone_Metal, Clang 01 | bossb.mp3: boss_cage, boss_lock |
+| METLImpt-Samsung Galaxy Smartphone, MCU_Stake, Hammer, Hit, Tent, Vampire | music: mu_trio |
+| MUSCChim-Tascam DR05, CU_Wind Chimes, Large, Pentatonic, Ringing | bossc.mp3: boss_heaven_wind; m05x.mp3: m05_cone |
+| MUSCPerc-Blue Snowball Microphone, CU_Hand Cymbals, Crash Together | bossa.mp3: boss_doom, boss_read; bossb.mp3: boss_final_die; bossc.mp3: boss_card, boss_heaven, boss_last, boss_split, boss_victory; c09.mp3: c09_curtain; m05x.mp3: m05_cone, m05_tear; music: mu_heaven, mu_hero, mu_hope, mu_intro, mu_slain, mu_summon, mu_totsa, mu_trio, mu_villains, mu_waltz, mu_win |
+| MUSCPerc-Blue Snowball Microphone, MCU_Egg Shaker, Bird Wings Flapping, Simulated | music: mu_totsa, mu_trio, mu_waltz |
+| MUSCTnprc-Blue Snowball Microphone, CU_Agogo Bells, Single High Note | bossa.mp3: boss_read |
+| RAINWood-Samsung Galaxy Smartphone, CU_Heavy | bossc.mp3: boss_rain |
+| THUN-Samsung Galaxy Smartphone, CU_Passing Thunder | bossc.mp3: boss_rain, boss_storm |
+| WOODImpt-Samsung Galaxy Smartphone, CU_Board Drop 03 | bossa.mp3: boss_doom; bossb.mp3: boss_mithat_ground, boss_slam_big; bossc.mp3: boss_slam; c03.mp3: c03_after, c03_strike; c07.mp3: c07_drag; c09.mp3: c09_after, c09_street; m05x.mp3: m05_after, m05_boom |
+| AIRHiss-Blue Snowball Microphone, CU_Steam Release, Acme Windmaster | c03.mp3: c03_after |
+| CLOTHRip-Blue Snowball Microphone, CU_Golf Glove, Velcro, Take Off | c07.mp3: c07_clench; c09.mp3: c09_wind; m05x.mp3: m05_fist |
+| WOODFric-Samsung Galaxy Smartphone, CU_Floorboard, Creak | c09.mp3: c09_wind |
+
+## Made entirely by our own code
+
+- **Menu music and menu sounds** (`mu_menu1.mp3`, `mu_menu2.mp3`, `mu_menu3.mp3`, `menu.mp3`): composed and generated for this game by our own program (`game/tools/menu_sound.py`) from computed waves and noise. No recording, loop or sample was used.
+- **All music** (`mu_*.mp3`): composed for this game and rendered note by note by our own program. Strings, choir, brass, organ, piano, celesta and bass are computed waves; no instrument library, loop, sample pack or existing song was used. Only drums, cymbals, clock ticks and bells in it are recordings, listed above.
+- **Madame French's voice and Fibberish**: computed waves shaped like random mouth positions. Nobody was recorded and nothing is said.
+- Sounds without any recording: `boss_final_laugh`, `boss_light`, `boss_sword_hum`, `boss_warn`, `boss_warn_red`, `c08_wah`, `far_siren`.

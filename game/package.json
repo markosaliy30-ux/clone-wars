@@ -1,1 +1,11 @@
-{"name":"london-souls","private":true,"type":"module","scripts":{"build":"node build.mjs","start":"node server.mjs"},"dependencies":{"three":"0.180.0","ws":"^8.18.0"},"devDependencies":{"esbuild":"^0.25.0"}}
+{
+ "name": "clone-wars",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "start": "node server.mjs"
+ },
+ "dependencies": {
+  "ws": "^8.18.0"
+ }
+}
